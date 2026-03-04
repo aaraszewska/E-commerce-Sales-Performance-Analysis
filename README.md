@@ -27,9 +27,9 @@ datetime	date of the order
 turnover	total revenue from the order
 purchase_cost	cost of goods sold
 ship_fee	shipping fee
-# revenue
-# number of orders
-# profit
+## revenue
+## number of orders
+## profit
 2️⃣ Customers Table
 
 Column	Description
@@ -39,16 +39,16 @@ country	customer's country
 gender	customer gender
 age_group	customer age segment
 customer_segment	value segment of the customer
-# customer distribution
-# customer segments
-# customer demographics
+## customer distribution
+## customer segments
+## customer demographics
 3️⃣ Campaign Table
 
 Column	Description
 datetime	campaign date
 cost	marketing campaign cost
-# marketing spending over time
-# relationship between marketing cost and sales
+## marketing spending over time
+## relationship between marketing cost and sales
 
 4️⃣ Shipping Table
 
@@ -57,6 +57,6 @@ orders_id	order identifier
 shipping_cost	cost of shipping
 shipping_time	delivery time
 region	delivery region
-# shipping costs
-# delivery performance
+## shipping costs
+## delivery performance
 
