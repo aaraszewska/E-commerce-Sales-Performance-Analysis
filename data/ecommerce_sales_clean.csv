@@ -1,0 +1,1295 @@
+order_id,order_date,customer_id,customer_segment,product_id,product_name,category,quantity,unit_price,discount,revenue,region,payment_method,order_status,year,month,month_name,quarter
+ORD1000,2023-08-22,C0210,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,West,Credit Card,Completed,2023,8,Aug,Q3
+ORD1001,2023-10-01,C0321,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,East,Paypal,Completed,2023,10,Oct,Q4
+ORD1002,2023-02-16,C0390,Returning,P004,Laptop Stand,Electronics,1,34.99,0.2,27.99,East,Credit Card,Completed,2023,2,Feb,Q1
+ORD1003,2023-05-31,C0075,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.15,93.48,North,Gift Card,Completed,2023,5,May,Q2
+ORD1004,2023-07-15,C0255,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1005,2023-03-22,C0301,New,P012,Air Fryer,Home & Kitchen,3,89.99,0.15,229.47,West,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1006,2023-02-24,C0184,New,P019,Hair Dryer,Beauty,5,49.99,0.05,237.45,West,Debit Card,Cancelled,2023,2,Feb,Q1
+ORD1007,2023-12-18,C0467,Returning,P002,Bluetooth Speaker,Electronics,5,49.99,0.2,199.96,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1008,2023-06-30,C0318,New,P007,Running Shoes,Sports,3,74.99,0.0,224.97,East,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1009,2023-03-09,C0168,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,East,Gift Card,Completed,2023,3,Mar,Q1
+ORD1010,2023-03-26,C0496,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.1,51.27,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1011,2023-10-13,C0008,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,Central,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1012,2023-08-30,C0168,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1013,2023-03-01,C0156,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,West,Debit Card,Completed,2023,3,Mar,Q1
+ORD1014,2023-12-10,C0485,New,P023,Notebook 3-Pack,Office,5,11.99,0.15,50.96,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1015,2023-11-12,C0017,New,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,North,Debit Card,Completed,2023,11,Nov,Q4
+ORD1016,2023-11-27,C0142,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,South,Gift Card,Returned,2023,11,Nov,Q4
+ORD1017,2023-01-11,C0125,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,South,Paypal,Completed,2023,1,Jan,Q1
+ORD1018,2023-11-02,C0067,Returning,P005,Mechanical Keyboard,Electronics,5,119.99,0.05,569.95,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1019,2023-05-02,C0090,New,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,North,Bank Transfer,Completed,2023,5,May,Q2
+ORD1020,2023-09-20,C0258,Vip,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.0,49.98,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1021,2023-07-25,C0252,Vip,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,South,Debit Card,Completed,2023,7,Jul,Q3
+ORD1022,2023-11-16,C0365,Vip,P018,Electric Toothbrush,Beauty,3,39.99,0.15,101.97,Central,Bank Transfer,Cancelled,2023,11,Nov,Q4
+ORD1023,2023-11-30,C0370,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.15,67.98,West,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1024,2023-06-10,C0131,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD1025,2023-08-10,C0191,Returning,P024,Desk Organizer,Office,2,19.99,0.0,39.98,North,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1026,2023-11-04,C0296,Returning,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1027,2023-07-08,C0294,New,P009,Resistance Bands Set,Sports,2,15.99,0.15,27.18,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD1028,2023-12-03,C0015,New,P009,Resistance Bands Set,Sports,2,15.99,0.05,30.38,North,Paypal,Completed,2023,12,Dec,Q4
+ORD1029,2023-07-25,C0325,Returning,P024,Desk Organizer,Office,1,19.99,0.0,19.99,East,Paypal,Completed,2023,7,Jul,Q3
+ORD1030,2023-07-09,C0398,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,North,Credit Card,Completed,2023,7,Jul,Q3
+ORD1031,2023-05-20,C0249,Vip,P014,Knife Set,Home & Kitchen,5,54.99,0.2,219.96,East,Bank Transfer,Completed,2023,5,May,Q2
+ORD1032,2023-02-26,C0304,New,P022,Fiction Novel - Bestseller,Books,4,14.99,0.05,56.96,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1033,2023-05-29,C0255,Returning,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,Central,Debit Card,Completed,2023,5,May,Q2
+ORD1034,2023-02-06,C0022,Vip,P024,Desk Organizer,Office,4,19.99,0.0,79.96,West,Gift Card,Completed,2023,2,Feb,Q1
+ORD1035,2023-08-02,C0011,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,East,Credit Card,Completed,2023,8,Aug,Q3
+ORD1036,2023-05-05,C0269,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.15,38.24,South,Credit Card,Completed,2023,5,May,Q2
+ORD1037,2023-09-19,C0262,New,P017,Vitamin C Serum,Beauty,2,22.99,0.1,41.38,South,Paypal,Completed,2023,9,Sep,Q3
+ORD1038,2023-02-22,C0089,Returning,P007,Running Shoes,Sports,5,74.99,0.0,374.95,West,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1039,2023-10-17,C0166,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1040,2023-01-29,C0159,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.2,31.97,North,Gift Card,Completed,2023,1,Jan,Q1
+ORD1041,2023-11-01,C0298,Vip,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.0,124.95,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1042,2023-09-01,C0231,New,P002,Bluetooth Speaker,Electronics,1,49.99,0.1,44.99,North,Paypal,Cancelled,2023,9,Sep,Q3
+ORD1043,2023-12-29,C0269,Returning,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.0,124.95,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1044,2023-11-28,C0049,New,P011,Coffee Maker,Home & Kitchen,5,59.99,0.15,254.96,Central,Paypal,Completed,2023,11,Nov,Q4
+ORD1045,2023-06-20,C0073,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.05,42.72,Central,Credit Card,Returned,2023,6,Jun,Q2
+ORD1046,2023-06-08,C0406,New,P021,Python Programming Book,Books,3,29.99,0.0,89.97,Central,Credit Card,Completed,2023,6,Jun,Q2
+ORD1047,2023-11-27,C0186,New,P017,Vitamin C Serum,Beauty,1,22.99,0.1,20.69,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1048,2023-03-21,C0260,New,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,Central,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1049,2023-03-20,C0395,New,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1050,2023-11-09,C0402,Returning,P024,Desk Organizer,Office,4,19.99,0.0,79.96,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1051,2023-07-15,C0495,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.0,109.98,West,Debit Card,Completed,2023,7,Jul,Q3
+ORD1052,2023-12-31,C0146,Vip,P004,Laptop Stand,Electronics,1,34.99,0.0,34.99,West,Credit Card,Completed,2023,12,Dec,Q4
+ORD1053,2023-08-01,C0192,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.15,39.08,North,Debit Card,Cancelled,2023,8,Aug,Q3
+ORD1054,2023-03-16,C0470,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,North,Credit Card,Completed,2023,3,Mar,Q1
+ORD1055,2023-05-12,C0281,Returning,P005,Mechanical Keyboard,Electronics,5,119.99,0.15,509.96,North,Paypal,Completed,2023,5,May,Q2
+ORD1056,2023-11-15,C0429,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1057,2023-05-04,C0341,New,P006,Yoga Mat,Sports,1,29.99,0.1,26.99,Central,Gift Card,Completed,2023,5,May,Q2
+ORD1058,2023-01-11,C0023,New,P016,Moisturizing Face Cream,Beauty,4,18.99,0.1,68.36,East,Paypal,Completed,2023,1,Jan,Q1
+ORD1059,2023-12-03,C0298,Vip,P025,Webcam 1080p,Electronics,3,69.99,0.0,209.97,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1060,2023-12-23,C0416,Returning,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD1061,2023-09-21,C0243,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD1062,2023-05-20,C0224,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.2,287.97,West,Bank Transfer,Completed,2023,5,May,Q2
+ORD1063,2023-09-23,C0373,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.0,39.96,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1064,2023-02-22,C0152,Vip,P022,Fiction Novel - Bestseller,Books,3,14.99,0.2,35.98,East,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1065,2023-06-30,C0141,New,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,South,Credit Card,Completed,2023,6,Jun,Q2
+ORD1066,2023-12-14,C0065,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.0,49.99,Central,Credit Card,Completed,2023,12,Dec,Q4
+ORD1067,2023-11-06,C0486,Returning,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.1,67.47,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1068,2023-09-13,C0061,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.05,113.97,West,Paypal,Completed,2023,9,Sep,Q3
+ORD1069,2023-03-04,C0232,Returning,P003,USB-C Charging Cable,Electronics,2,9.99,0.2,15.98,East,Debit Card,Cancelled,2023,3,Mar,Q1
+ORD1070,2023-12-30,C0149,New,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1071,2023-04-25,C0406,New,P007,Running Shoes,Sports,2,74.99,0.0,149.98,East,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1072,2023-10-10,C0034,New,P003,USB-C Charging Cable,Electronics,3,9.99,0.15,25.47,West,Gift Card,Cancelled,2023,10,Oct,Q4
+ORD1073,2023-02-07,C0329,New,P011,Coffee Maker,Home & Kitchen,1,59.99,0.2,47.99,Central,Gift Card,Completed,2023,2,Feb,Q1
+ORD1074,2023-03-08,C0426,New,P002,Bluetooth Speaker,Electronics,1,49.99,0.0,49.99,South,Debit Card,Completed,2023,3,Mar,Q1
+ORD1075,2023-02-10,C0490,Returning,P021,Python Programming Book,Books,5,29.99,0.05,142.45,Central,Paypal,Completed,2023,2,Feb,Q1
+ORD1076,2023-03-20,C0369,Vip,P020,Sunscreen SPF50,Beauty,5,14.99,0.1,67.45,North,Credit Card,Completed,2023,3,Mar,Q1
+ORD1077,2023-10-23,C0393,Vip,P007,Running Shoes,Sports,5,74.99,0.15,318.71,Central,Debit Card,Completed,2023,10,Oct,Q4
+ORD1078,2023-09-05,C0208,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.2,35.98,West,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1079,2023-04-15,C0161,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.1,323.97,Central,Credit Card,Returned,2023,4,Apr,Q2
+ORD1080,2023-06-13,C0137,New,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,Central,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1081,2023-08-28,C0255,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,South,Gift Card,Returned,2023,8,Aug,Q3
+ORD1082,2023-06-30,C0254,Returning,P010,Protein Powder 2lb,Sports,5,39.99,0.2,159.96,South,Debit Card,Completed,2023,6,Jun,Q2
+ORD1083,2023-07-07,C0292,Returning,P002,Bluetooth Speaker,Electronics,5,49.99,0.0,249.95,West,Gift Card,Completed,2023,7,Jul,Q3
+ORD1084,2023-11-16,C0066,Returning,P004,Laptop Stand,Electronics,1,34.99,0.15,29.74,East,Paypal,Completed,2023,11,Nov,Q4
+ORD1085,2023-07-25,C0020,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.1,89.98,Central,Paypal,Completed,2023,7,Jul,Q3
+ORD1086,2023-06-13,C0379,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.1,40.47,Central,Debit Card,Completed,2023,6,Jun,Q2
+ORD1087,2023-07-08,C0214,Vip,P004,Laptop Stand,Electronics,5,34.99,0.05,166.2,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD1088,2023-08-31,C0401,New,P021,Python Programming Book,Books,5,29.99,0.0,149.95,Central,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1089,2023-05-05,C0057,Returning,P023,Notebook 3-Pack,Office,2,11.99,0.0,23.98,South,Bank Transfer,Completed,2023,5,May,Q2
+ORD1090,2023-09-23,C0340,Vip,P011,Coffee Maker,Home & Kitchen,4,59.99,0.15,203.97,East,Gift Card,Completed,2023,9,Sep,Q3
+ORD1091,2023-12-15,C0136,Returning,P023,Notebook 3-Pack,Office,5,11.99,0.2,47.96,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1092,2023-12-20,C0246,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.05,170.97,West,Debit Card,Completed,2023,12,Dec,Q4
+ORD1093,2023-03-16,C0490,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.1,35.99,South,Paypal,Completed,2023,3,Mar,Q1
+ORD1094,2023-10-03,C0357,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,North,Gift Card,Completed,2023,10,Oct,Q4
+ORD1095,2023-01-27,C0368,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,South,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1096,2023-12-01,C0245,Returning,P016,Moisturizing Face Cream,Beauty,2,18.99,0.05,36.08,North,Gift Card,Completed,2023,12,Dec,Q4
+ORD1097,2023-04-29,C0436,New,P024,Desk Organizer,Office,1,19.99,0.0,19.99,North,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1098,2023-09-11,C0493,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1099,2023-10-06,C0436,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.2,479.96,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD1100,2023-04-06,C0405,New,P011,Coffee Maker,Home & Kitchen,3,59.99,0.0,179.97,West,Gift Card,Completed,2023,4,Apr,Q2
+ORD1102,2023-06-18,C0294,New,P024,Desk Organizer,Office,1,19.99,0.05,18.99,North,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1103,2023-06-07,C0258,Vip,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,South,Paypal,Completed,2023,6,Jun,Q2
+ORD1104,2023-03-10,C0383,New,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.1,112.45,Central,Paypal,Completed,2023,3,Mar,Q1
+ORD1105,2023-11-02,C0270,Returning,P003,USB-C Charging Cable,Electronics,4,9.99,0.1,35.96,Central,Gift Card,Completed,2023,11,Nov,Q4
+ORD1106,2023-03-18,C0227,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,West,Credit Card,Completed,2023,3,Mar,Q1
+ORD1107,2023-08-21,C0234,New,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,North,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1108,2023-01-24,C0033,Returning,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,North,Debit Card,Returned,2023,1,Jan,Q1
+ORD1109,2023-07-29,C0393,Vip,P005,Mechanical Keyboard,Electronics,4,119.99,0.1,431.96,West,Bank Transfer,Cancelled,2023,7,Jul,Q3
+ORD1110,2023-12-05,C0335,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.0,359.97,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD1111,2023-10-06,C0422,Vip,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,North,Credit Card,Completed,2023,10,Oct,Q4
+ORD1112,2023-12-05,C0480,New,P025,Webcam 1080p,Electronics,1,69.99,0.0,69.99,Central,Credit Card,Completed,2023,12,Dec,Q4
+ORD1113,2023-07-25,C0112,Vip,P018,Electric Toothbrush,Beauty,1,39.99,0.0,39.99,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1114,2023-10-23,C0420,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,South,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1115,2023-06-03,C0486,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,East,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1116,2023-09-26,C0210,New,P014,Knife Set,Home & Kitchen,2,54.99,0.05,104.48,South,Debit Card,Completed,2023,9,Sep,Q3
+ORD1117,2023-12-29,C0469,New,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.15,21.24,South,Debit Card,Returned,2023,12,Dec,Q4
+ORD1118,2023-04-15,C0473,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.1,35.96,East,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1119,2023-12-11,C0448,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.0,49.99,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1120,2023-06-20,C0109,Vip,P001,Wireless Headphones,Electronics,2,89.99,0.0,179.98,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1121,2023-10-10,C0195,New,P010,Protein Powder 2lb,Sports,4,39.99,0.1,143.96,West,Credit Card,Completed,2023,10,Oct,Q4
+ORD1122,2023-07-09,C0289,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,West,Debit Card,Completed,2023,7,Jul,Q3
+ORD1123,2023-03-20,C0195,New,P008,Water Bottle,Sports,5,19.99,0.0,99.95,East,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1124,2023-11-25,C0087,New,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.0,74.97,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1125,2023-09-26,C0484,Returning,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,South,Credit Card,Completed,2023,9,Sep,Q3
+ORD1126,2023-04-22,C0031,Returning,P012,Air Fryer,Home & Kitchen,5,89.99,0.2,359.96,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD1127,2023-05-21,C0009,New,P010,Protein Powder 2lb,Sports,5,39.99,0.15,169.96,North,Gift Card,Completed,2023,5,May,Q2
+ORD1128,2023-03-18,C0270,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.1,40.47,West,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1129,2023-10-17,C0116,Returning,P023,Notebook 3-Pack,Office,3,11.99,0.0,35.97,North,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1130,2023-07-14,C0029,New,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD1131,2023-01-22,C0455,New,P023,Notebook 3-Pack,Office,5,11.99,0.2,47.96,East,Gift Card,Completed,2023,1,Jan,Q1
+ORD1132,2023-10-16,C0476,Returning,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,West,Credit Card,Returned,2023,10,Oct,Q4
+ORD1133,2023-06-03,C0291,New,P008,Water Bottle,Sports,4,19.99,0.1,71.96,North,Gift Card,Completed,2023,6,Jun,Q2
+ORD1134,2023-06-27,C0119,Returning,P014,Knife Set,Home & Kitchen,1,54.99,0.1,49.49,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD1135,2023-11-21,C0252,Vip,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.1,44.98,Central,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1137,2023-02-22,C0221,Returning,P006,Yoga Mat,Sports,4,29.99,0.15,101.97,Central,Gift Card,Completed,2023,2,Feb,Q1
+ORD1138,2023-01-07,C0399,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,South,Debit Card,Completed,2023,1,Jan,Q1
+ORD1139,2023-06-04,C0033,Returning,P005,Mechanical Keyboard,Electronics,2,119.99,0.15,203.98,East,Debit Card,Completed,2023,6,Jun,Q2
+ORD1140,2023-09-11,C0235,Vip,P007,Running Shoes,Sports,1,74.99,0.0,74.99,Central,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1141,2023-06-18,C0418,New,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,West,Debit Card,Completed,2023,6,Jun,Q2
+ORD1142,2023-06-13,C0325,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD1143,2023-10-16,C0093,New,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,West,Debit Card,Returned,2023,10,Oct,Q4
+ORD1144,2023-12-21,C0345,Vip,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1145,2023-02-07,C0246,Returning,P020,Sunscreen SPF50,Beauty,5,14.99,0.15,63.71,West,Gift Card,Completed,2023,2,Feb,Q1
+ORD1146,2023-10-02,C0056,Vip,P003,USB-C Charging Cable,Electronics,2,9.99,0.1,17.98,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD1147,2023-08-09,C0133,New,P004,Laptop Stand,Electronics,2,34.99,0.0,69.98,Central,Gift Card,Completed,2023,8,Aug,Q3
+ORD1148,2023-03-19,C0248,New,P001,Wireless Headphones,Electronics,1,89.99,0.05,85.49,South,Debit Card,Completed,2023,3,Mar,Q1
+ORD1149,2023-06-09,C0267,Vip,P007,Running Shoes,Sports,4,74.99,0.1,269.96,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD1150,2023-06-03,C0059,Returning,P023,Notebook 3-Pack,Office,1,11.99,0.1,10.79,South,Gift Card,Completed,2023,6,Jun,Q2
+ORD1151,2023-06-19,C0119,Returning,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.0,99.96,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1152,2023-08-19,C0003,Vip,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,Central,Credit Card,Completed,2023,8,Aug,Q3
+ORD1153,2023-10-02,C0101,Vip,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1154,2023-07-18,C0059,Returning,P019,Hair Dryer,Beauty,3,49.99,0.1,134.97,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD1155,2023-10-30,C0161,New,P005,Mechanical Keyboard,Electronics,1,119.99,0.0,119.99,Central,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1156,2023-10-22,C0250,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,East,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1157,2023-11-14,C0488,Returning,P012,Air Fryer,Home & Kitchen,1,89.99,0.2,71.99,Central,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1158,2023-08-16,C0290,New,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,South,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1159,2023-09-11,C0294,New,P004,Laptop Stand,Electronics,1,34.99,0.05,33.24,North,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1160,2023-10-07,C0053,New,P014,Knife Set,Home & Kitchen,2,54.99,0.05,104.48,North,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1161,2023-05-02,C0302,New,P024,Desk Organizer,Office,3,19.99,0.15,50.97,South,Credit Card,Completed,2023,5,May,Q2
+ORD1162,2023-10-19,C0306,Returning,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1163,2023-12-14,C0493,Returning,P005,Mechanical Keyboard,Electronics,4,119.99,0.0,479.96,South,Paypal,Cancelled,2023,12,Dec,Q4
+ORD1164,2023-12-13,C0296,Returning,P005,Mechanical Keyboard,Electronics,3,119.99,0.15,305.97,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1165,2023-12-22,C0233,Returning,P012,Air Fryer,Home & Kitchen,4,89.99,0.1,323.96,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1166,2023-11-22,C0436,New,P012,Air Fryer,Home & Kitchen,1,89.99,0.15,76.49,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD1167,2023-05-26,C0067,Returning,P019,Hair Dryer,Beauty,5,49.99,0.2,199.96,North,Credit Card,Completed,2023,5,May,Q2
+ORD1168,2023-11-17,C0009,New,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.0,24.99,South,Paypal,Completed,2023,11,Nov,Q4
+ORD1169,2023-11-29,C0048,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.05,45.57,North,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1171,2023-01-05,C0419,Vip,P011,Coffee Maker,Home & Kitchen,1,59.99,0.15,50.99,North,Credit Card,Completed,2023,1,Jan,Q1
+ORD1172,2023-02-22,C0071,Vip,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,Central,Credit Card,Completed,2023,2,Feb,Q1
+ORD1173,2023-11-09,C0180,Returning,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.0,49.98,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1174,2023-02-21,C0302,New,P004,Laptop Stand,Electronics,4,34.99,0.1,125.96,East,Credit Card,Returned,2023,2,Feb,Q1
+ORD1175,2023-05-08,C0370,Returning,P020,Sunscreen SPF50,Beauty,5,14.99,0.05,71.2,East,Paypal,Completed,2023,5,May,Q2
+ORD1176,2023-09-23,C0383,New,P007,Running Shoes,Sports,4,74.99,0.05,284.96,South,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1177,2023-07-17,C0327,New,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,East,Paypal,Completed,2023,7,Jul,Q3
+ORD1178,2023-10-19,C0350,New,P018,Electric Toothbrush,Beauty,2,39.99,0.2,63.98,North,Credit Card,Returned,2023,10,Oct,Q4
+ORD1179,2023-05-15,C0486,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.05,189.96,West,Credit Card,Completed,2023,5,May,Q2
+ORD1180,2023-11-24,C0079,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1181,2023-06-17,C0391,Returning,P021,Python Programming Book,Books,1,29.99,0.05,28.49,North,Paypal,Completed,2023,6,Jun,Q2
+ORD1182,2023-03-01,C0029,New,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1183,2023-06-27,C0133,New,P024,Desk Organizer,Office,2,19.99,0.1,35.98,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD1184,2023-05-20,C0365,Vip,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,Central,Paypal,Completed,2023,5,May,Q2
+ORD1185,2023-07-08,C0053,New,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,North,Paypal,Completed,2023,7,Jul,Q3
+ORD1186,2023-01-24,C0472,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,West,Paypal,Completed,2023,1,Jan,Q1
+ORD1187,2023-06-14,C0164,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,North,Paypal,Completed,2023,6,Jun,Q2
+ORD1188,2023-06-09,C0234,New,P018,Electric Toothbrush,Beauty,1,39.99,0.1,35.99,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1189,2023-08-26,C0396,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.0,37.98,Central,Debit Card,Completed,2023,8,Aug,Q3
+ORD1190,2023-11-22,C0487,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,East,Credit Card,Completed,2023,11,Nov,Q4
+ORD1191,2023-04-16,C0215,New,P008,Water Bottle,Sports,4,19.99,0.0,79.96,North,Paypal,Returned,2023,4,Apr,Q2
+ORD1192,2023-09-24,C0235,Vip,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,Central,Gift Card,Completed,2023,9,Sep,Q3
+ORD1193,2023-02-01,C0122,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.05,341.97,East,Debit Card,Completed,2023,2,Feb,Q1
+ORD1194,2023-08-20,C0484,Returning,P003,USB-C Charging Cable,Electronics,2,9.99,0.0,19.98,South,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1195,2023-08-27,C0275,Returning,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,North,Paypal,Completed,2023,8,Aug,Q3
+ORD1196,2023-12-18,C0357,Returning,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1197,2023-07-22,C0154,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,Central,Paypal,Completed,2023,7,Jul,Q3
+ORD1198,2023-03-13,C0426,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,North,Gift Card,Completed,2023,3,Mar,Q1
+ORD1199,2023-10-28,C0012,New,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,East,Credit Card,Completed,2023,10,Oct,Q4
+ORD1200,2023-01-26,C0222,Vip,P019,Hair Dryer,Beauty,4,49.99,0.2,159.97,South,Paypal,Completed,2023,1,Jan,Q1
+ORD1201,2023-05-21,C0018,Vip,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,West,Credit Card,Completed,2023,5,May,Q2
+ORD1202,2023-02-14,C0215,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,West,Debit Card,Completed,2023,2,Feb,Q1
+ORD1203,2023-09-03,C0177,New,P016,Moisturizing Face Cream,Beauty,5,18.99,0.1,85.45,South,Credit Card,Completed,2023,9,Sep,Q3
+ORD1204,2023-05-24,C0272,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,East,Gift Card,Returned,2023,5,May,Q2
+ORD1205,2023-07-18,C0091,Returning,P006,Yoga Mat,Sports,2,29.99,0.1,53.98,North,Debit Card,Completed,2023,7,Jul,Q3
+ORD1206,2023-10-18,C0486,Returning,P019,Hair Dryer,Beauty,2,49.99,0.2,79.98,North,Paypal,Completed,2023,10,Oct,Q4
+ORD1207,2023-11-05,C0245,Returning,P017,Vitamin C Serum,Beauty,1,22.99,0.1,20.69,South,Debit Card,Completed,2023,11,Nov,Q4
+ORD1208,2023-01-31,C0361,Vip,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,East,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1209,2023-10-28,C0166,Returning,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD1210,2023-10-15,C0403,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,East,Paypal,Completed,2023,10,Oct,Q4
+ORD1211,2023-12-26,C0436,New,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1212,2023-11-24,C0073,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,North,Debit Card,Completed,2023,11,Nov,Q4
+ORD1214,2023-07-31,C0180,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.15,191.21,South,Paypal,Completed,2023,7,Jul,Q3
+ORD1215,2023-08-20,C0151,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.1,44.99,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1216,2023-02-17,C0458,Vip,P020,Sunscreen SPF50,Beauty,4,14.99,0.0,59.96,West,Paypal,Completed,2023,2,Feb,Q1
+ORD1217,2023-01-28,C0499,Returning,P007,Running Shoes,Sports,2,74.99,0.15,127.48,East,Debit Card,Completed,2023,1,Jan,Q1
+ORD1218,2023-06-02,C0202,Returning,P002,Bluetooth Speaker,Electronics,5,49.99,0.2,199.96,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1219,2023-09-03,C0106,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.05,170.98,West,Bank Transfer,Returned,2023,9,Sep,Q3
+ORD1220,2023-05-16,C0199,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.1,71.98,East,Bank Transfer,Completed,2023,5,May,Q2
+ORD1221,2023-08-27,C0289,New,P009,Resistance Bands Set,Sports,1,15.99,0.0,15.99,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1222,2023-10-29,C0431,New,P002,Bluetooth Speaker,Electronics,4,49.99,0.15,169.97,Central,Paypal,Returned,2023,10,Oct,Q4
+ORD1223,2023-09-01,C0463,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,South,Paypal,Completed,2023,9,Sep,Q3
+ORD1224,2023-04-09,C0041,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,East,Debit Card,Cancelled,2023,4,Apr,Q2
+ORD1225,2023-02-04,C0204,New,P018,Electric Toothbrush,Beauty,5,39.99,0.1,179.96,North,Gift Card,Completed,2023,2,Feb,Q1
+ORD1226,2023-10-28,C0058,Vip,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,North,Credit Card,Completed,2023,10,Oct,Q4
+ORD1227,2023-05-16,C0293,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.2,75.96,Central,Bank Transfer,Completed,2023,5,May,Q2
+ORD1228,2023-01-20,C0354,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,North,Debit Card,Completed,2023,1,Jan,Q1
+ORD1229,2023-06-05,C0440,New,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,East,Debit Card,Completed,2023,6,Jun,Q2
+ORD1230,2023-02-15,C0468,New,P007,Running Shoes,Sports,4,74.99,0.2,239.97,Central,Paypal,Completed,2023,2,Feb,Q1
+ORD1231,2023-02-03,C0207,New,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1232,2023-01-17,C0361,Vip,P012,Air Fryer,Home & Kitchen,2,89.99,0.05,170.98,North,Credit Card,Completed,2023,1,Jan,Q1
+ORD1233,2023-05-04,C0229,New,P020,Sunscreen SPF50,Beauty,2,14.99,0.2,23.98,East,Credit Card,Completed,2023,5,May,Q2
+ORD1234,2023-05-26,C0084,New,P002,Bluetooth Speaker,Electronics,5,49.99,0.0,249.95,East,Bank Transfer,Completed,2023,5,May,Q2
+ORD1235,2023-09-20,C0496,Returning,P025,Webcam 1080p,Electronics,1,69.99,0.2,55.99,North,Paypal,Completed,2023,9,Sep,Q3
+ORD1236,2023-12-30,C0459,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.1,197.96,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1237,2023-07-23,C0262,New,P001,Wireless Headphones,Electronics,3,89.99,0.05,256.47,East,Debit Card,Completed,2023,7,Jul,Q3
+ORD1238,2023-05-22,C0488,Returning,P023,Notebook 3-Pack,Office,3,11.99,0.0,35.97,Central,Bank Transfer,Completed,2023,5,May,Q2
+ORD1239,2023-12-05,C0370,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.2,95.99,West,Credit Card,Cancelled,2023,12,Dec,Q4
+ORD1240,2023-11-23,C0184,New,P022,Fiction Novel - Bestseller,Books,5,14.99,0.05,71.2,South,Debit Card,Completed,2023,11,Nov,Q4
+ORD1241,2023-04-24,C0447,New,P024,Desk Organizer,Office,3,19.99,0.15,50.97,East,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1242,2023-03-02,C0299,Returning,P021,Python Programming Book,Books,5,29.99,0.0,149.95,West,Gift Card,Completed,2023,3,Mar,Q1
+ORD1243,2023-06-02,C0071,Vip,P005,Mechanical Keyboard,Electronics,2,119.99,0.1,215.98,West,Paypal,Completed,2023,6,Jun,Q2
+ORD1244,2023-09-07,C0161,New,P006,Yoga Mat,Sports,1,29.99,0.0,29.99,Central,Paypal,Completed,2023,9,Sep,Q3
+ORD1246,2023-09-29,C0003,Vip,P022,Fiction Novel - Bestseller,Books,2,14.99,0.0,29.98,West,Gift Card,Completed,2023,9,Sep,Q3
+ORD1247,2023-10-29,C0422,Vip,P003,USB-C Charging Cable,Electronics,1,9.99,0.05,9.49,Central,Debit Card,Returned,2023,10,Oct,Q4
+ORD1248,2023-03-10,C0184,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.0,37.98,South,Paypal,Returned,2023,3,Mar,Q1
+ORD1249,2023-03-09,C0302,New,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,West,Debit Card,Completed,2023,3,Mar,Q1
+ORD1250,2023-10-01,C0025,New,P020,Sunscreen SPF50,Beauty,1,14.99,0.0,14.99,North,Gift Card,Completed,2023,10,Oct,Q4
+ORD1251,2023-05-10,C0106,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.05,113.99,Central,Gift Card,Completed,2023,5,May,Q2
+ORD1252,2023-12-25,C0262,New,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1253,2023-04-14,C0152,Vip,P014,Knife Set,Home & Kitchen,2,54.99,0.0,109.98,West,Debit Card,Completed,2023,4,Apr,Q2
+ORD1254,2023-05-01,C0046,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.2,11.99,North,Debit Card,Completed,2023,5,May,Q2
+ORD1255,2023-11-26,C0136,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD1256,2023-12-13,C0060,New,P024,Desk Organizer,Office,1,19.99,0.0,19.99,East,Debit Card,Completed,2023,12,Dec,Q4
+ORD1257,2023-02-17,C0094,Returning,P011,Coffee Maker,Home & Kitchen,1,59.99,0.15,50.99,West,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1258,2023-11-29,C0058,Vip,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,Central,Bank Transfer,Cancelled,2023,11,Nov,Q4
+ORD1259,2023-10-19,C0313,Returning,P006,Yoga Mat,Sports,4,29.99,0.1,107.96,South,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1260,2023-09-07,C0226,Returning,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,Central,Gift Card,Completed,2023,9,Sep,Q3
+ORD1261,2023-10-17,C0448,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,West,Paypal,Completed,2023,10,Oct,Q4
+ORD1262,2023-11-10,C0479,New,P021,Python Programming Book,Books,2,29.99,0.2,47.98,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD1263,2023-05-04,C0026,New,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,North,Bank Transfer,Completed,2023,5,May,Q2
+ORD1264,2023-08-18,C0229,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,West,Bank Transfer,Cancelled,2023,8,Aug,Q3
+ORD1265,2023-11-23,C0288,New,P017,Vitamin C Serum,Beauty,2,22.99,0.2,36.78,South,Bank Transfer,Returned,2023,11,Nov,Q4
+ORD1266,2023-06-19,C0308,Vip,P020,Sunscreen SPF50,Beauty,4,14.99,0.1,53.96,South,Credit Card,Completed,2023,6,Jun,Q2
+ORD1267,2023-06-24,C0494,New,P021,Python Programming Book,Books,3,29.99,0.1,80.97,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1268,2023-02-24,C0097,Returning,P007,Running Shoes,Sports,1,74.99,0.15,63.74,East,Credit Card,Completed,2023,2,Feb,Q1
+ORD1269,2023-08-01,C0429,Returning,P021,Python Programming Book,Books,5,29.99,0.0,149.95,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1270,2023-09-13,C0025,New,P024,Desk Organizer,Office,5,19.99,0.15,84.96,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1271,2023-03-07,C0308,Vip,P022,Fiction Novel - Bestseller,Books,5,14.99,0.1,67.45,South,Debit Card,Completed,2023,3,Mar,Q1
+ORD1272,2023-05-31,C0071,Vip,P005,Mechanical Keyboard,Electronics,4,119.99,0.05,455.96,Central,Paypal,Completed,2023,5,May,Q2
+ORD1273,2023-04-13,C0149,New,P023,Notebook 3-Pack,Office,3,11.99,0.0,35.97,Central,Gift Card,Cancelled,2023,4,Apr,Q2
+ORD1274,2023-12-22,C0060,New,P023,Notebook 3-Pack,Office,3,11.99,0.2,28.78,Central,Debit Card,Completed,2023,12,Dec,Q4
+ORD1275,2023-09-25,C0075,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1276,2023-12-20,C0386,New,P007,Running Shoes,Sports,5,74.99,0.0,374.95,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1277,2023-11-28,C0262,New,P008,Water Bottle,Sports,3,19.99,0.0,59.97,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1278,2023-01-28,C0104,New,P009,Resistance Bands Set,Sports,5,15.99,0.2,63.96,East,Gift Card,Completed,2023,1,Jan,Q1
+ORD1279,2023-04-10,C0350,New,P006,Yoga Mat,Sports,1,29.99,0.0,29.99,North,Bank Transfer,Returned,2023,4,Apr,Q2
+ORD1280,2023-05-23,C0083,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.05,569.95,North,Paypal,Completed,2023,5,May,Q2
+ORD1281,2023-06-15,C0478,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.05,332.45,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1282,2023-09-24,C0082,New,P017,Vitamin C Serum,Beauty,4,22.99,0.15,78.17,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1283,2023-07-04,C0317,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.2,279.96,North,Credit Card,Cancelled,2023,7,Jul,Q3
+ORD1284,2023-12-09,C0464,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,North,Bank Transfer,Returned,2023,12,Dec,Q4
+ORD1285,2023-05-12,C0013,Vip,P010,Protein Powder 2lb,Sports,5,39.99,0.1,179.96,East,Paypal,Completed,2023,5,May,Q2
+ORD1286,2023-06-14,C0086,Returning,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1287,2023-02-23,C0450,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,East,Credit Card,Completed,2023,2,Feb,Q1
+ORD1288,2023-02-14,C0407,New,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,West,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1289,2023-11-19,C0009,New,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1290,2023-12-25,C0476,Returning,P012,Air Fryer,Home & Kitchen,5,89.99,0.0,449.95,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1291,2023-07-15,C0016,Returning,P022,Fiction Novel - Bestseller,Books,4,14.99,0.0,59.96,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1292,2023-11-21,C0455,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,North,Gift Card,Completed,2023,11,Nov,Q4
+ORD1293,2023-11-02,C0485,New,P018,Electric Toothbrush,Beauty,1,39.99,0.05,37.99,South,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1294,2023-11-27,C0083,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1295,2023-10-09,C0038,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,East,Debit Card,Completed,2023,10,Oct,Q4
+ORD1296,2023-05-01,C0036,New,P020,Sunscreen SPF50,Beauty,2,14.99,0.1,26.98,Central,Paypal,Completed,2023,5,May,Q2
+ORD1297,2023-10-17,C0491,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD1298,2023-07-04,C0170,New,P024,Desk Organizer,Office,4,19.99,0.2,63.97,North,Paypal,Completed,2023,7,Jul,Q3
+ORD1299,2023-11-27,C0440,New,P009,Resistance Bands Set,Sports,2,15.99,0.0,31.98,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD1300,2023-09-17,C0297,Returning,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,Central,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1301,2023-12-01,C0201,New,P012,Air Fryer,Home & Kitchen,2,89.99,0.05,170.98,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1302,2023-11-11,C0264,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.2,111.98,South,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1303,2023-07-03,C0250,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.0,139.98,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1304,2023-07-18,C0452,New,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.0,24.99,Central,Debit Card,Cancelled,2023,7,Jul,Q3
+ORD1305,2023-05-15,C0090,New,P019,Hair Dryer,Beauty,4,49.99,0.15,169.97,Central,Debit Card,Completed,2023,5,May,Q2
+ORD1307,2023-03-26,C0330,Vip,P017,Vitamin C Serum,Beauty,3,22.99,0.0,68.97,North,Paypal,Completed,2023,3,Mar,Q1
+ORD1308,2023-09-03,C0083,New,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1309,2023-03-17,C0473,New,P009,Resistance Bands Set,Sports,2,15.99,0.15,27.18,East,Credit Card,Completed,2023,3,Mar,Q1
+ORD1310,2023-04-21,C0445,Vip,P016,Moisturizing Face Cream,Beauty,4,18.99,0.0,75.96,Central,Paypal,Completed,2023,4,Apr,Q2
+ORD1311,2023-11-16,C0086,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.2,38.38,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1312,2023-01-09,C0351,New,P017,Vitamin C Serum,Beauty,4,22.99,0.0,91.96,Central,Credit Card,Completed,2023,1,Jan,Q1
+ORD1314,2023-08-04,C0358,Returning,P002,Bluetooth Speaker,Electronics,5,49.99,0.15,212.46,West,Debit Card,Completed,2023,8,Aug,Q3
+ORD1315,2023-12-23,C0069,New,P014,Knife Set,Home & Kitchen,3,54.99,0.2,131.98,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1316,2023-07-29,C0364,Returning,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,East,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1317,2023-07-05,C0334,Returning,P014,Knife Set,Home & Kitchen,5,54.99,0.05,261.2,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1318,2023-12-15,C0212,New,P007,Running Shoes,Sports,5,74.99,0.2,299.96,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1319,2023-12-04,C0229,New,P008,Water Bottle,Sports,2,19.99,0.0,39.98,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1320,2023-12-23,C0083,New,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,Central,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1321,2023-02-15,C0190,Returning,P008,Water Bottle,Sports,1,19.99,0.0,19.99,Central,Debit Card,Completed,2023,2,Feb,Q1
+ORD1322,2023-12-31,C0485,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.2,79.98,Central,Debit Card,Completed,2023,12,Dec,Q4
+ORD1323,2023-04-10,C0262,New,P020,Sunscreen SPF50,Beauty,5,14.99,0.0,74.95,North,Paypal,Completed,2023,4,Apr,Q2
+ORD1324,2023-07-24,C0208,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD1326,2023-09-17,C0258,Vip,P003,USB-C Charging Cable,Electronics,3,9.99,0.1,26.97,Central,Gift Card,Returned,2023,9,Sep,Q3
+ORD1327,2023-07-13,C0125,Returning,P025,Webcam 1080p,Electronics,3,69.99,0.2,167.98,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD1328,2023-05-13,C0404,Returning,P021,Python Programming Book,Books,2,29.99,0.0,59.98,Central,Credit Card,Completed,2023,5,May,Q2
+ORD1329,2023-12-25,C0148,New,P008,Water Bottle,Sports,1,19.99,0.15,16.99,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1330,2023-06-10,C0138,Returning,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,East,Paypal,Completed,2023,6,Jun,Q2
+ORD1331,2023-04-28,C0429,Returning,P008,Water Bottle,Sports,5,19.99,0.1,89.95,West,Gift Card,Completed,2023,4,Apr,Q2
+ORD1332,2023-09-04,C0253,New,P011,Coffee Maker,Home & Kitchen,5,59.99,0.05,284.95,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1333,2023-03-07,C0245,Returning,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1334,2023-08-24,C0007,New,P001,Wireless Headphones,Electronics,2,89.99,0.15,152.98,East,Paypal,Completed,2023,8,Aug,Q3
+ORD1335,2023-10-08,C0242,New,P009,Resistance Bands Set,Sports,5,15.99,0.1,71.95,East,Debit Card,Completed,2023,10,Oct,Q4
+ORD1336,2023-07-25,C0293,Returning,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1337,2023-07-15,C0077,New,P024,Desk Organizer,Office,4,19.99,0.0,79.96,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD1338,2023-06-03,C0025,New,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,West,Credit Card,Completed,2023,6,Jun,Q2
+ORD1339,2023-05-14,C0286,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.1,107.97,Central,Paypal,Completed,2023,5,May,Q2
+ORD1340,2023-10-23,C0276,New,P021,Python Programming Book,Books,2,29.99,0.05,56.98,West,Credit Card,Completed,2023,10,Oct,Q4
+ORD1341,2023-07-15,C0324,New,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.0,49.98,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD1342,2023-02-06,C0117,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.1,161.97,West,Debit Card,Completed,2023,2,Feb,Q1
+ORD1343,2023-07-31,C0065,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.05,170.98,South,Bank Transfer,Returned,2023,7,Jul,Q3
+ORD1344,2023-02-22,C0281,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,North,Debit Card,Completed,2023,2,Feb,Q1
+ORD1345,2023-11-13,C0477,Returning,P021,Python Programming Book,Books,4,29.99,0.05,113.96,South,Paypal,Completed,2023,11,Nov,Q4
+ORD1346,2023-01-15,C0441,Returning,P012,Air Fryer,Home & Kitchen,3,89.99,0.2,215.98,Central,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1347,2023-12-24,C0306,Returning,P019,Hair Dryer,Beauty,4,49.99,0.15,169.97,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1348,2023-10-04,C0227,New,P003,USB-C Charging Cable,Electronics,3,9.99,0.1,26.97,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1349,2023-06-26,C0005,Returning,P018,Electric Toothbrush,Beauty,4,39.99,0.2,127.97,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1350,2023-04-07,C0224,New,P018,Electric Toothbrush,Beauty,4,39.99,0.0,159.96,West,Paypal,Completed,2023,4,Apr,Q2
+ORD1351,2023-05-15,C0123,Returning,P021,Python Programming Book,Books,5,29.99,0.05,142.45,West,Paypal,Completed,2023,5,May,Q2
+ORD1352,2023-02-05,C0057,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.2,127.97,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1353,2023-01-12,C0145,Returning,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,South,Credit Card,Completed,2023,1,Jan,Q1
+ORD1354,2023-09-10,C0160,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.1,197.96,South,Credit Card,Completed,2023,9,Sep,Q3
+ORD1355,2023-04-03,C0419,Vip,P009,Resistance Bands Set,Sports,4,15.99,0.0,63.96,West,Paypal,Completed,2023,4,Apr,Q2
+ORD1356,2023-01-18,C0395,New,P024,Desk Organizer,Office,1,19.99,0.0,19.99,East,Paypal,Completed,2023,1,Jan,Q1
+ORD1357,2023-11-19,C0480,New,P024,Desk Organizer,Office,5,19.99,0.0,99.95,North,Paypal,Completed,2023,11,Nov,Q4
+ORD1358,2023-02-27,C0167,New,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,South,Credit Card,Completed,2023,2,Feb,Q1
+ORD1359,2023-12-20,C0080,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,East,Credit Card,Completed,2023,12,Dec,Q4
+ORD1360,2023-01-31,C0360,Returning,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,East,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1361,2023-04-09,C0184,New,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.05,85.48,East,Gift Card,Completed,2023,4,Apr,Q2
+ORD1362,2023-12-23,C0096,Returning,P019,Hair Dryer,Beauty,5,49.99,0.1,224.96,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1363,2023-03-24,C0231,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.05,341.97,Central,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1364,2023-11-14,C0318,New,P025,Webcam 1080p,Electronics,2,69.99,0.1,125.98,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1365,2023-10-10,C0166,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.1,143.96,South,Paypal,Completed,2023,10,Oct,Q4
+ORD1366,2023-01-17,C0099,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,Central,Gift Card,Completed,2023,1,Jan,Q1
+ORD1367,2023-12-26,C0188,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1368,2023-11-24,C0381,Returning,P018,Electric Toothbrush,Beauty,4,39.99,0.1,143.96,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1369,2023-09-23,C0119,Returning,P024,Desk Organizer,Office,5,19.99,0.15,84.96,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1370,2023-10-13,C0393,Vip,P004,Laptop Stand,Electronics,5,34.99,0.1,157.46,North,Paypal,Completed,2023,10,Oct,Q4
+ORD1371,2023-04-03,C0173,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.2,36.78,East,Debit Card,Returned,2023,4,Apr,Q2
+ORD1372,2023-06-15,C0280,Returning,P019,Hair Dryer,Beauty,2,49.99,0.15,84.98,West,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1373,2023-07-23,C0146,Vip,P002,Bluetooth Speaker,Electronics,5,49.99,0.0,249.95,East,Paypal,Completed,2023,7,Jul,Q3
+ORD1374,2023-12-20,C0262,New,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,East,Debit Card,Completed,2023,12,Dec,Q4
+ORD1375,2023-10-26,C0416,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,North,Debit Card,Completed,2023,10,Oct,Q4
+ORD1376,2023-09-05,C0360,Returning,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,Central,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1377,2023-06-21,C0214,Vip,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,West,Credit Card,Completed,2023,6,Jun,Q2
+ORD1378,2023-06-06,C0277,New,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,West,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1379,2023-11-01,C0114,Returning,P003,USB-C Charging Cable,Electronics,4,9.99,0.05,37.96,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD1380,2023-05-15,C0223,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,Central,Paypal,Completed,2023,5,May,Q2
+ORD1381,2023-10-15,C0269,Returning,P024,Desk Organizer,Office,2,19.99,0.0,39.98,Central,Credit Card,Completed,2023,10,Oct,Q4
+ORD1382,2023-08-05,C0165,New,P007,Running Shoes,Sports,3,74.99,0.0,224.97,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD1383,2023-03-16,C0103,New,P008,Water Bottle,Sports,3,19.99,0.0,59.97,North,Paypal,Completed,2023,3,Mar,Q1
+ORD1384,2023-05-28,C0412,New,P023,Notebook 3-Pack,Office,1,11.99,0.05,11.39,Central,Paypal,Completed,2023,5,May,Q2
+ORD1385,2023-04-15,C0133,New,P025,Webcam 1080p,Electronics,5,69.99,0.2,279.96,North,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1386,2023-09-27,C0031,Returning,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,North,Credit Card,Completed,2023,9,Sep,Q3
+ORD1387,2023-12-06,C0185,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1388,2023-12-30,C0249,Vip,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1389,2023-06-06,C0382,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,South,Gift Card,Completed,2023,6,Jun,Q2
+ORD1390,2023-11-17,C0456,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.05,42.74,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1391,2023-07-15,C0314,Vip,P022,Fiction Novel - Bestseller,Books,2,14.99,0.15,25.48,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1392,2023-08-18,C0335,New,P007,Running Shoes,Sports,2,74.99,0.0,149.98,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1393,2023-06-12,C0486,Returning,P018,Electric Toothbrush,Beauty,1,39.99,0.0,39.99,East,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1394,2023-07-30,C0479,New,P024,Desk Organizer,Office,3,19.99,0.0,59.97,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD1395,2023-11-10,C0119,Returning,P008,Water Bottle,Sports,1,19.99,0.1,17.99,Central,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1396,2023-12-31,C0437,Vip,P006,Yoga Mat,Sports,4,29.99,0.2,95.97,West,Credit Card,Completed,2023,12,Dec,Q4
+ORD1397,2023-02-03,C0444,Vip,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.2,99.96,West,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1398,2023-07-21,C0293,Returning,P024,Desk Organizer,Office,5,19.99,0.0,99.95,North,Paypal,Completed,2023,7,Jul,Q3
+ORD1399,2023-09-23,C0021,New,P024,Desk Organizer,Office,5,19.99,0.15,84.96,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1400,2023-05-27,C0151,Returning,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,West,Credit Card,Completed,2023,5,May,Q2
+ORD1401,2023-09-14,C0300,New,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,West,Gift Card,Completed,2023,9,Sep,Q3
+ORD1402,2023-12-31,C0047,Returning,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.1,67.47,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1403,2023-11-21,C0363,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.0,91.96,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1404,2023-12-04,C0445,Vip,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,West,Debit Card,Completed,2023,12,Dec,Q4
+ORD1405,2023-11-17,C0492,Vip,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD1406,2023-09-10,C0338,Returning,P019,Hair Dryer,Beauty,4,49.99,0.2,159.97,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1407,2023-04-17,C0029,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.0,359.97,Central,Debit Card,Completed,2023,4,Apr,Q2
+ORD1408,2023-01-26,C0083,New,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,North,Credit Card,Returned,2023,1,Jan,Q1
+ORD1409,2023-06-03,C0420,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.15,38.24,North,Debit Card,Completed,2023,6,Jun,Q2
+ORD1410,2023-06-18,C0108,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,North,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1411,2023-12-19,C0148,New,P023,Notebook 3-Pack,Office,4,11.99,0.1,43.16,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1412,2023-10-16,C0324,New,P024,Desk Organizer,Office,4,19.99,0.2,63.97,East,Paypal,Completed,2023,10,Oct,Q4
+ORD1413,2023-01-01,C0321,Returning,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.0,24.99,East,Debit Card,Completed,2023,1,Jan,Q1
+ORD1414,2023-04-19,C0354,Returning,P007,Running Shoes,Sports,3,74.99,0.05,213.72,East,Credit Card,Completed,2023,4,Apr,Q2
+ORD1415,2023-06-24,C0316,Returning,P019,Hair Dryer,Beauty,1,49.99,0.0,49.99,West,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1416,2023-09-04,C0457,New,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.1,112.45,North,Gift Card,Completed,2023,9,Sep,Q3
+ORD1417,2023-06-03,C0162,New,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD1418,2023-03-18,C0174,New,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,East,Debit Card,Completed,2023,3,Mar,Q1
+ORD1419,2023-12-30,C0045,New,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,Central,Debit Card,Completed,2023,12,Dec,Q4
+ORD1420,2023-03-31,C0399,Returning,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,Central,Paypal,Completed,2023,3,Mar,Q1
+ORD1421,2023-04-08,C0376,New,P016,Moisturizing Face Cream,Beauty,5,18.99,0.05,90.2,Central,Paypal,Completed,2023,4,Apr,Q2
+ORD1422,2023-08-24,C0060,New,P017,Vitamin C Serum,Beauty,1,22.99,0.05,21.84,North,Debit Card,Completed,2023,8,Aug,Q3
+ORD1423,2023-12-04,C0296,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1424,2023-12-10,C0081,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.0,359.97,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1425,2023-06-29,C0073,New,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,Central,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1426,2023-01-26,C0463,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,Central,Gift Card,Completed,2023,1,Jan,Q1
+ORD1427,2023-11-19,C0229,New,P023,Notebook 3-Pack,Office,5,11.99,0.1,53.96,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1428,2023-08-27,C0417,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.0,39.96,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1429,2023-11-12,C0201,New,P012,Air Fryer,Home & Kitchen,2,89.99,0.1,161.98,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD1430,2023-09-01,C0237,Returning,P016,Moisturizing Face Cream,Beauty,2,18.99,0.05,36.08,North,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1431,2023-02-24,C0037,Vip,P021,Python Programming Book,Books,3,29.99,0.2,71.98,Central,Paypal,Completed,2023,2,Feb,Q1
+ORD1432,2023-09-04,C0107,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.15,254.96,Central,Paypal,Completed,2023,9,Sep,Q3
+ORD1433,2023-12-31,C0059,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.2,75.96,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1434,2023-12-17,C0420,Returning,P025,Webcam 1080p,Electronics,4,69.99,0.1,251.96,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1435,2023-11-22,C0076,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.2,111.98,South,Paypal,Completed,2023,11,Nov,Q4
+ORD1436,2023-12-15,C0292,Returning,P010,Protein Powder 2lb,Sports,3,39.99,0.15,101.97,Central,Credit Card,Completed,2023,12,Dec,Q4
+ORD1437,2023-05-31,C0496,Returning,P018,Electric Toothbrush,Beauty,1,39.99,0.0,39.99,East,Credit Card,Completed,2023,5,May,Q2
+ORD1438,2023-05-01,C0202,Returning,P019,Hair Dryer,Beauty,3,49.99,0.15,127.47,South,Bank Transfer,Completed,2023,5,May,Q2
+ORD1439,2023-03-13,C0432,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.15,114.72,South,Credit Card,Completed,2023,3,Mar,Q1
+ORD1440,2023-09-07,C0044,Returning,P005,Mechanical Keyboard,Electronics,2,119.99,0.15,203.98,West,Gift Card,Completed,2023,9,Sep,Q3
+ORD1441,2023-04-03,C0283,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.15,186.97,Central,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1442,2023-05-18,C0296,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,North,Gift Card,Cancelled,2023,5,May,Q2
+ORD1443,2023-02-10,C0270,Returning,P024,Desk Organizer,Office,3,19.99,0.2,47.98,South,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1444,2023-11-19,C0040,Returning,P022,Fiction Novel - Bestseller,Books,5,14.99,0.05,71.2,North,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1445,2023-08-21,C0294,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.15,48.42,South,Credit Card,Completed,2023,8,Aug,Q3
+ORD1446,2023-12-22,C0156,Returning,P024,Desk Organizer,Office,5,19.99,0.05,94.95,North,Debit Card,Completed,2023,12,Dec,Q4
+ORD1447,2023-11-16,C0043,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.0,37.98,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD1448,2023-05-12,C0310,Returning,P004,Laptop Stand,Electronics,2,34.99,0.0,69.98,South,Bank Transfer,Completed,2023,5,May,Q2
+ORD1449,2023-01-17,C0496,Returning,P003,USB-C Charging Cable,Electronics,2,9.99,0.0,19.98,West,Paypal,Completed,2023,1,Jan,Q1
+ORD1450,2023-12-05,C0086,Returning,P021,Python Programming Book,Books,2,29.99,0.1,53.98,North,Paypal,Completed,2023,12,Dec,Q4
+ORD1451,2023-08-26,C0244,Returning,P010,Protein Powder 2lb,Sports,5,39.99,0.0,199.95,South,Gift Card,Completed,2023,8,Aug,Q3
+ORD1452,2023-08-11,C0196,New,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.0,74.97,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD1453,2023-11-30,C0139,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.0,179.97,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1454,2023-04-10,C0354,Returning,P022,Fiction Novel - Bestseller,Books,2,14.99,0.1,26.98,North,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1455,2023-12-17,C0372,New,P008,Water Bottle,Sports,3,19.99,0.05,56.97,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1456,2023-11-03,C0491,Returning,P023,Notebook 3-Pack,Office,1,11.99,0.0,11.99,Central,Paypal,Completed,2023,11,Nov,Q4
+ORD1457,2023-05-10,C0480,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.2,11.99,East,Debit Card,Completed,2023,5,May,Q2
+ORD1458,2023-07-15,C0133,New,P002,Bluetooth Speaker,Electronics,3,49.99,0.0,149.97,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1459,2023-02-25,C0221,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.0,139.98,North,Credit Card,Completed,2023,2,Feb,Q1
+ORD1460,2023-08-17,C0077,New,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD1461,2023-09-09,C0433,Vip,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1462,2023-10-18,C0171,Returning,P012,Air Fryer,Home & Kitchen,3,89.99,0.15,229.47,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1463,2023-06-24,C0390,Returning,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.0,74.97,South,Debit Card,Completed,2023,6,Jun,Q2
+ORD1464,2023-12-23,C0323,Returning,P004,Laptop Stand,Electronics,3,34.99,0.2,83.98,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD1465,2023-04-09,C0123,Returning,P019,Hair Dryer,Beauty,4,49.99,0.15,169.97,Central,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1466,2023-01-09,C0173,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.15,42.49,West,Gift Card,Completed,2023,1,Jan,Q1
+ORD1467,2023-09-08,C0465,Vip,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD1468,2023-02-24,C0410,New,P020,Sunscreen SPF50,Beauty,5,14.99,0.0,74.95,West,Debit Card,Completed,2023,2,Feb,Q1
+ORD1469,2023-10-22,C0429,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,South,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1470,2023-10-11,C0474,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,West,Paypal,Completed,2023,10,Oct,Q4
+ORD1471,2023-02-11,C0475,New,P006,Yoga Mat,Sports,1,29.99,0.05,28.49,South,Paypal,Completed,2023,2,Feb,Q1
+ORD1472,2023-09-25,C0481,Returning,P008,Water Bottle,Sports,2,19.99,0.0,39.98,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD1473,2023-06-28,C0121,New,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,Central,Gift Card,Cancelled,2023,6,Jun,Q2
+ORD1474,2023-04-23,C0338,Returning,P021,Python Programming Book,Books,2,29.99,0.05,56.98,West,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1475,2023-04-01,C0028,Returning,P002,Bluetooth Speaker,Electronics,3,49.99,0.05,142.47,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD1476,2023-10-03,C0249,Vip,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,Central,Debit Card,Completed,2023,10,Oct,Q4
+ORD1477,2023-08-03,C0460,Vip,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1478,2023-09-06,C0075,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.2,87.98,South,Debit Card,Completed,2023,9,Sep,Q3
+ORD1479,2023-05-19,C0017,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,West,Paypal,Completed,2023,5,May,Q2
+ORD1480,2023-06-25,C0310,Returning,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,West,Gift Card,Completed,2023,6,Jun,Q2
+ORD1481,2023-08-25,C0220,New,P024,Desk Organizer,Office,2,19.99,0.0,39.98,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1482,2023-09-16,C0202,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.0,91.96,North,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1483,2023-04-22,C0123,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,Central,Gift Card,Completed,2023,4,Apr,Q2
+ORD1484,2023-12-27,C0321,Returning,P012,Air Fryer,Home & Kitchen,4,89.99,0.0,359.96,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1485,2023-01-17,C0139,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,North,Gift Card,Completed,2023,1,Jan,Q1
+ORD1486,2023-12-12,C0057,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.1,179.96,Central,Credit Card,Completed,2023,12,Dec,Q4
+ORD1487,2023-04-15,C0123,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,South,Paypal,Completed,2023,4,Apr,Q2
+ORD1488,2023-06-14,C0258,Vip,P009,Resistance Bands Set,Sports,4,15.99,0.05,60.76,Central,Gift Card,Completed,2023,6,Jun,Q2
+ORD1489,2023-03-04,C0348,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.05,189.95,North,Paypal,Completed,2023,3,Mar,Q1
+ORD1490,2023-08-23,C0460,Vip,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.05,85.48,North,Paypal,Returned,2023,8,Aug,Q3
+ORD1491,2023-09-12,C0267,Vip,P007,Running Shoes,Sports,1,74.99,0.05,71.24,West,Debit Card,Completed,2023,9,Sep,Q3
+ORD1492,2023-08-04,C0011,New,P021,Python Programming Book,Books,3,29.99,0.0,89.97,Central,Debit Card,Completed,2023,8,Aug,Q3
+ORD1493,2023-07-30,C0331,New,P021,Python Programming Book,Books,3,29.99,0.2,71.98,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1494,2023-06-05,C0088,Returning,P010,Protein Powder 2lb,Sports,3,39.99,0.0,119.97,North,Paypal,Completed,2023,6,Jun,Q2
+ORD1495,2023-06-30,C0317,Returning,P006,Yoga Mat,Sports,2,29.99,0.05,56.98,South,Paypal,Completed,2023,6,Jun,Q2
+ORD1496,2023-05-02,C0295,New,P011,Coffee Maker,Home & Kitchen,2,59.99,0.2,95.98,North,Debit Card,Completed,2023,5,May,Q2
+ORD1497,2023-06-26,C0277,New,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.05,47.48,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1498,2023-06-13,C0280,Returning,P024,Desk Organizer,Office,5,19.99,0.1,89.95,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1499,2023-08-15,C0375,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD1500,2023-04-23,C0168,Returning,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,East,Paypal,Completed,2023,4,Apr,Q2
+ORD1501,2023-01-12,C0347,New,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.15,21.24,North,Debit Card,Completed,2023,1,Jan,Q1
+ORD1502,2023-07-23,C0190,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.1,197.96,West,Gift Card,Completed,2023,7,Jul,Q3
+ORD1503,2023-02-14,C0380,Vip,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.2,79.97,West,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1504,2023-11-03,C0156,Returning,P007,Running Shoes,Sports,4,74.99,0.1,269.96,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD1505,2023-05-20,C0237,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,West,Credit Card,Completed,2023,5,May,Q2
+ORD1506,2023-06-05,C0238,Returning,P024,Desk Organizer,Office,2,19.99,0.0,39.98,West,Credit Card,Completed,2023,6,Jun,Q2
+ORD1507,2023-12-01,C0214,Vip,P010,Protein Powder 2lb,Sports,2,39.99,0.2,63.98,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1508,2023-07-05,C0224,New,P019,Hair Dryer,Beauty,3,49.99,0.2,119.98,Central,Credit Card,Returned,2023,7,Jul,Q3
+ORD1509,2023-05-13,C0075,Returning,P002,Bluetooth Speaker,Electronics,3,49.99,0.2,119.98,East,Debit Card,Completed,2023,5,May,Q2
+ORD1510,2023-07-02,C0272,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,South,Gift Card,Completed,2023,7,Jul,Q3
+ORD1511,2023-12-17,C0351,New,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1512,2023-05-25,C0211,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,South,Gift Card,Completed,2023,5,May,Q2
+ORD1513,2023-11-11,C0434,Returning,P017,Vitamin C Serum,Beauty,5,22.99,0.0,114.95,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1514,2023-09-03,C0186,New,P023,Notebook 3-Pack,Office,2,11.99,0.2,19.18,East,Paypal,Completed,2023,9,Sep,Q3
+ORD1515,2023-12-30,C0418,New,P024,Desk Organizer,Office,1,19.99,0.0,19.99,East,Paypal,Completed,2023,12,Dec,Q4
+ORD1516,2023-04-18,C0218,Returning,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,South,Credit Card,Completed,2023,4,Apr,Q2
+ORD1517,2023-09-20,C0061,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,North,Gift Card,Completed,2023,9,Sep,Q3
+ORD1518,2023-04-13,C0015,New,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,East,Debit Card,Completed,2023,4,Apr,Q2
+ORD1519,2023-11-10,C0035,Returning,P019,Hair Dryer,Beauty,1,49.99,0.0,49.99,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1520,2023-09-01,C0095,New,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1521,2023-04-27,C0161,New,P025,Webcam 1080p,Electronics,1,69.99,0.2,55.99,East,Gift Card,Completed,2023,4,Apr,Q2
+ORD1522,2023-01-21,C0060,New,P016,Moisturizing Face Cream,Beauty,4,18.99,0.05,72.16,West,Paypal,Completed,2023,1,Jan,Q1
+ORD1523,2023-10-11,C0097,Returning,P014,Knife Set,Home & Kitchen,1,54.99,0.2,43.99,West,Credit Card,Returned,2023,10,Oct,Q4
+ORD1524,2023-07-22,C0347,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,North,Paypal,Completed,2023,7,Jul,Q3
+ORD1525,2023-02-03,C0174,New,P007,Running Shoes,Sports,2,74.99,0.15,127.48,East,Gift Card,Completed,2023,2,Feb,Q1
+ORD1526,2023-10-31,C0483,New,P021,Python Programming Book,Books,4,29.99,0.1,107.96,West,Gift Card,Completed,2023,10,Oct,Q4
+ORD1527,2023-05-23,C0056,Vip,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.05,23.74,North,Credit Card,Completed,2023,5,May,Q2
+ORD1528,2023-04-02,C0168,Returning,P022,Fiction Novel - Bestseller,Books,2,14.99,0.05,28.48,Central,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1529,2023-08-27,C0255,Returning,P022,Fiction Novel - Bestseller,Books,4,14.99,0.05,56.96,North,Credit Card,Completed,2023,8,Aug,Q3
+ORD1530,2023-03-02,C0437,Vip,P011,Coffee Maker,Home & Kitchen,4,59.99,0.2,191.97,East,Paypal,Completed,2023,3,Mar,Q1
+ORD1531,2023-09-09,C0367,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.2,127.97,Central,Gift Card,Completed,2023,9,Sep,Q3
+ORD1532,2023-10-20,C0438,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,Central,Debit Card,Completed,2023,10,Oct,Q4
+ORD1533,2023-05-26,C0303,New,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,North,Debit Card,Completed,2023,5,May,Q2
+ORD1534,2023-07-14,C0183,Returning,P012,Air Fryer,Home & Kitchen,4,89.99,0.1,323.96,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD1535,2023-02-28,C0276,New,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,West,Debit Card,Completed,2023,2,Feb,Q1
+ORD1536,2023-10-29,C0194,Vip,P011,Coffee Maker,Home & Kitchen,5,59.99,0.15,254.96,South,Debit Card,Completed,2023,10,Oct,Q4
+ORD1537,2023-09-12,C0342,Returning,P025,Webcam 1080p,Electronics,3,69.99,0.0,209.97,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1538,2023-10-02,C0025,New,P009,Resistance Bands Set,Sports,3,15.99,0.15,40.77,Central,Credit Card,Completed,2023,10,Oct,Q4
+ORD1539,2023-10-31,C0291,New,P003,USB-C Charging Cable,Electronics,5,9.99,0.2,39.96,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1540,2023-06-03,C0161,New,P018,Electric Toothbrush,Beauty,2,39.99,0.15,67.98,Central,Paypal,Completed,2023,6,Jun,Q2
+ORD1541,2023-10-23,C0493,Returning,P022,Fiction Novel - Bestseller,Books,4,14.99,0.05,56.96,West,Gift Card,Returned,2023,10,Oct,Q4
+ORD1542,2023-11-17,C0187,Returning,P007,Running Shoes,Sports,4,74.99,0.0,299.96,West,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1543,2023-07-31,C0331,New,P010,Protein Powder 2lb,Sports,2,39.99,0.05,75.98,South,Paypal,Completed,2023,7,Jul,Q3
+ORD1544,2023-01-15,C0238,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.15,135.97,East,Paypal,Completed,2023,1,Jan,Q1
+ORD1545,2023-01-15,C0338,Returning,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,North,Credit Card,Completed,2023,1,Jan,Q1
+ORD1546,2023-02-12,C0444,Vip,P010,Protein Powder 2lb,Sports,1,39.99,0.15,33.99,West,Paypal,Completed,2023,2,Feb,Q1
+ORD1547,2023-05-01,C0257,New,P024,Desk Organizer,Office,1,19.99,0.05,18.99,East,Debit Card,Completed,2023,5,May,Q2
+ORD1548,2023-04-22,C0110,Returning,P006,Yoga Mat,Sports,3,29.99,0.2,71.98,Central,Debit Card,Completed,2023,4,Apr,Q2
+ORD1549,2023-12-25,C0280,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.2,191.97,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1550,2023-06-07,C0018,Vip,P020,Sunscreen SPF50,Beauty,1,14.99,0.0,14.99,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD1551,2023-08-15,C0475,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.05,128.22,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1552,2023-11-26,C0141,New,P002,Bluetooth Speaker,Electronics,1,49.99,0.2,39.99,West,Credit Card,Completed,2023,11,Nov,Q4
+ORD1553,2023-09-17,C0309,Returning,P014,Knife Set,Home & Kitchen,5,54.99,0.1,247.45,South,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1554,2023-11-25,C0103,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.1,121.47,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1555,2023-12-18,C0232,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,East,Paypal,Completed,2023,12,Dec,Q4
+ORD1556,2023-02-13,C0202,Returning,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,Central,Paypal,Completed,2023,2,Feb,Q1
+ORD1557,2023-04-12,C0026,New,P006,Yoga Mat,Sports,4,29.99,0.15,101.97,South,Gift Card,Completed,2023,4,Apr,Q2
+ORD1558,2023-03-02,C0223,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.2,73.57,East,Debit Card,Completed,2023,3,Mar,Q1
+ORD1559,2023-09-11,C0439,New,P014,Knife Set,Home & Kitchen,2,54.99,0.0,109.98,West,Paypal,Cancelled,2023,9,Sep,Q3
+ORD1560,2023-01-15,C0121,New,P009,Resistance Bands Set,Sports,5,15.99,0.2,63.96,West,Credit Card,Completed,2023,1,Jan,Q1
+ORD1561,2023-01-06,C0499,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,East,Credit Card,Completed,2023,1,Jan,Q1
+ORD1562,2023-01-27,C0242,New,P008,Water Bottle,Sports,3,19.99,0.0,59.97,West,Debit Card,Completed,2023,1,Jan,Q1
+ORD1563,2023-10-14,C0134,New,P006,Yoga Mat,Sports,2,29.99,0.2,47.98,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1564,2023-08-10,C0161,New,P004,Laptop Stand,Electronics,1,34.99,0.0,34.99,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1565,2023-05-16,C0458,Vip,P014,Knife Set,Home & Kitchen,2,54.99,0.1,98.98,Central,Bank Transfer,Completed,2023,5,May,Q2
+ORD1566,2023-01-28,C0118,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,North,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1567,2023-01-21,C0288,New,P023,Notebook 3-Pack,Office,4,11.99,0.2,38.37,North,Debit Card,Completed,2023,1,Jan,Q1
+ORD1568,2023-02-17,C0093,New,P010,Protein Powder 2lb,Sports,2,39.99,0.05,75.98,North,Gift Card,Completed,2023,2,Feb,Q1
+ORD1569,2023-10-20,C0127,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.0,39.96,North,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1570,2023-07-11,C0429,Returning,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1571,2023-11-01,C0497,Vip,P011,Coffee Maker,Home & Kitchen,1,59.99,0.2,47.99,Central,Paypal,Completed,2023,11,Nov,Q4
+ORD1572,2023-11-26,C0381,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.15,42.49,West,Credit Card,Completed,2023,11,Nov,Q4
+ORD1573,2023-03-25,C0146,Vip,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,East,Gift Card,Completed,2023,3,Mar,Q1
+ORD1574,2023-03-09,C0427,New,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,Central,Gift Card,Completed,2023,3,Mar,Q1
+ORD1575,2023-08-05,C0416,Returning,P014,Knife Set,Home & Kitchen,3,54.99,0.0,164.97,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1576,2023-12-13,C0366,Returning,P022,Fiction Novel - Bestseller,Books,2,14.99,0.2,23.98,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1577,2023-09-02,C0351,New,P005,Mechanical Keyboard,Electronics,3,119.99,0.0,359.97,North,Credit Card,Completed,2023,9,Sep,Q3
+ORD1578,2023-09-20,C0212,New,P014,Knife Set,Home & Kitchen,1,54.99,0.2,43.99,East,Gift Card,Completed,2023,9,Sep,Q3
+ORD1579,2023-01-09,C0237,Returning,P022,Fiction Novel - Bestseller,Books,2,14.99,0.0,29.98,East,Debit Card,Completed,2023,1,Jan,Q1
+ORD1580,2023-12-10,C0175,Returning,P009,Resistance Bands Set,Sports,2,15.99,0.0,31.98,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1581,2023-10-01,C0060,New,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,Central,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1582,2023-06-05,C0185,New,P020,Sunscreen SPF50,Beauty,4,14.99,0.05,56.96,North,Paypal,Completed,2023,6,Jun,Q2
+ORD1583,2023-01-14,C0075,Returning,P021,Python Programming Book,Books,2,29.99,0.15,50.98,North,Debit Card,Completed,2023,1,Jan,Q1
+ORD1584,2023-08-26,C0012,New,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1585,2023-10-27,C0292,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1586,2023-11-02,C0019,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.15,135.97,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1587,2023-08-05,C0033,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.15,101.97,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1588,2023-12-24,C0148,New,P006,Yoga Mat,Sports,2,29.99,0.2,47.98,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1589,2023-12-03,C0371,New,P010,Protein Powder 2lb,Sports,4,39.99,0.15,135.97,West,Paypal,Completed,2023,12,Dec,Q4
+ORD1590,2023-11-15,C0384,New,P023,Notebook 3-Pack,Office,1,11.99,0.2,9.59,North,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1591,2023-09-10,C0286,Returning,P007,Running Shoes,Sports,1,74.99,0.0,74.99,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1592,2023-06-22,C0117,Returning,P020,Sunscreen SPF50,Beauty,1,14.99,0.0,14.99,North,Gift Card,Completed,2023,6,Jun,Q2
+ORD1593,2023-12-20,C0343,Returning,P020,Sunscreen SPF50,Beauty,1,14.99,0.0,14.99,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1594,2023-11-09,C0422,Vip,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,South,Debit Card,Completed,2023,11,Nov,Q4
+ORD1595,2023-12-29,C0256,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1596,2023-01-04,C0175,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,East,Paypal,Completed,2023,1,Jan,Q1
+ORD1597,2023-09-29,C0071,Vip,P008,Water Bottle,Sports,4,19.99,0.15,67.97,Central,Debit Card,Completed,2023,9,Sep,Q3
+ORD1598,2023-01-16,C0006,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,South,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1599,2023-02-01,C0339,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,Central,Debit Card,Returned,2023,2,Feb,Q1
+ORD1600,2023-08-03,C0359,Returning,P022,Fiction Novel - Bestseller,Books,5,14.99,0.05,71.2,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1601,2023-12-25,C0106,Returning,P021,Python Programming Book,Books,5,29.99,0.2,119.96,West,Paypal,Completed,2023,12,Dec,Q4
+ORD1602,2023-06-04,C0172,New,P018,Electric Toothbrush,Beauty,4,39.99,0.0,159.96,Central,Gift Card,Completed,2023,6,Jun,Q2
+ORD1603,2023-06-09,C0326,New,P025,Webcam 1080p,Electronics,2,69.99,0.0,139.98,South,Debit Card,Completed,2023,6,Jun,Q2
+ORD1604,2023-07-10,C0182,Returning,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,Central,Credit Card,Completed,2023,7,Jul,Q3
+ORD1605,2023-08-21,C0413,Vip,P008,Water Bottle,Sports,5,19.99,0.0,99.95,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1606,2023-07-13,C0054,New,P008,Water Bottle,Sports,3,19.99,0.0,59.97,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1607,2023-02-11,C0455,New,P014,Knife Set,Home & Kitchen,2,54.99,0.2,87.98,West,Gift Card,Completed,2023,2,Feb,Q1
+ORD1608,2023-10-14,C0447,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.2,107.98,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1609,2023-03-25,C0249,Vip,P005,Mechanical Keyboard,Electronics,4,119.99,0.0,479.96,South,Bank Transfer,Returned,2023,3,Mar,Q1
+ORD1610,2023-08-31,C0484,Returning,P006,Yoga Mat,Sports,5,29.99,0.1,134.95,North,Credit Card,Completed,2023,8,Aug,Q3
+ORD1611,2023-07-09,C0268,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD1612,2023-03-15,C0216,Returning,P019,Hair Dryer,Beauty,1,49.99,0.05,47.49,West,Credit Card,Completed,2023,3,Mar,Q1
+ORD1613,2023-08-02,C0290,New,P010,Protein Powder 2lb,Sports,4,39.99,0.1,143.96,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1614,2023-03-12,C0390,Returning,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.2,79.97,Central,Gift Card,Completed,2023,3,Mar,Q1
+ORD1615,2023-07-29,C0174,New,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,North,Paypal,Returned,2023,7,Jul,Q3
+ORD1616,2023-12-29,C0408,Returning,P021,Python Programming Book,Books,3,29.99,0.0,89.97,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1617,2023-09-25,C0258,Vip,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,East,Paypal,Completed,2023,9,Sep,Q3
+ORD1618,2023-10-24,C0311,New,P018,Electric Toothbrush,Beauty,3,39.99,0.15,101.97,East,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1619,2023-04-03,C0163,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.05,87.36,East,Paypal,Completed,2023,4,Apr,Q2
+ORD1620,2023-04-04,C0079,Returning,P003,USB-C Charging Cable,Electronics,3,9.99,0.15,25.47,South,Credit Card,Completed,2023,4,Apr,Q2
+ORD1621,2023-01-30,C0164,Returning,P004,Laptop Stand,Electronics,2,34.99,0.15,59.48,North,Credit Card,Completed,2023,1,Jan,Q1
+ORD1622,2023-04-14,C0301,New,P020,Sunscreen SPF50,Beauty,2,14.99,0.2,23.98,East,Credit Card,Completed,2023,4,Apr,Q2
+ORD1623,2023-06-12,C0034,New,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1624,2023-10-28,C0391,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1625,2023-03-14,C0401,New,P006,Yoga Mat,Sports,2,29.99,0.15,50.98,West,Gift Card,Returned,2023,3,Mar,Q1
+ORD1626,2023-03-27,C0140,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.05,90.2,South,Gift Card,Completed,2023,3,Mar,Q1
+ORD1627,2023-09-19,C0379,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1628,2023-12-29,C0340,Vip,P008,Water Bottle,Sports,3,19.99,0.1,53.97,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD1629,2023-11-08,C0345,Vip,P001,Wireless Headphones,Electronics,2,89.99,0.15,152.98,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD1630,2023-11-29,C0016,Returning,P018,Electric Toothbrush,Beauty,4,39.99,0.0,159.96,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1631,2023-03-05,C0228,Returning,P007,Running Shoes,Sports,1,74.99,0.0,74.99,East,Paypal,Completed,2023,3,Mar,Q1
+ORD1632,2023-11-17,C0114,Returning,P023,Notebook 3-Pack,Office,2,11.99,0.2,19.18,Central,Paypal,Returned,2023,11,Nov,Q4
+ORD1633,2023-01-04,C0203,Returning,P021,Python Programming Book,Books,1,29.99,0.05,28.49,Central,Gift Card,Completed,2023,1,Jan,Q1
+ORD1634,2023-10-17,C0066,Returning,P019,Hair Dryer,Beauty,1,49.99,0.0,49.99,Central,Debit Card,Completed,2023,10,Oct,Q4
+ORD1635,2023-12-21,C0130,New,P020,Sunscreen SPF50,Beauty,5,14.99,0.2,59.96,North,Debit Card,Completed,2023,12,Dec,Q4
+ORD1636,2023-07-28,C0266,New,P022,Fiction Novel - Bestseller,Books,4,14.99,0.2,47.97,South,Credit Card,Completed,2023,7,Jul,Q3
+ORD1637,2023-09-30,C0201,New,P001,Wireless Headphones,Electronics,2,89.99,0.1,161.98,South,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1638,2023-04-11,C0033,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,East,Debit Card,Completed,2023,4,Apr,Q2
+ORD1639,2023-05-07,C0491,Returning,P008,Water Bottle,Sports,3,19.99,0.0,59.97,North,Gift Card,Completed,2023,5,May,Q2
+ORD1640,2023-11-14,C0321,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,East,Credit Card,Completed,2023,11,Nov,Q4
+ORD1641,2023-03-07,C0029,New,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.15,63.72,East,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1642,2023-07-25,C0211,New,P025,Webcam 1080p,Electronics,2,69.99,0.0,139.98,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD1643,2023-02-21,C0401,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.2,11.99,North,Gift Card,Completed,2023,2,Feb,Q1
+ORD1644,2023-05-12,C0372,New,P016,Moisturizing Face Cream,Beauty,5,18.99,0.2,75.96,South,Debit Card,Completed,2023,5,May,Q2
+ORD1645,2023-10-27,C0387,New,P021,Python Programming Book,Books,3,29.99,0.05,85.47,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD1646,2023-11-05,C0497,Vip,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,North,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1647,2023-06-26,C0328,Returning,P007,Running Shoes,Sports,2,74.99,0.0,149.98,West,Gift Card,Completed,2023,6,Jun,Q2
+ORD1648,2023-12-21,C0290,New,P019,Hair Dryer,Beauty,3,49.99,0.05,142.47,North,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1649,2023-11-24,C0239,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1650,2023-04-16,C0186,New,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,West,Paypal,Completed,2023,4,Apr,Q2
+ORD1651,2023-11-20,C0185,New,P025,Webcam 1080p,Electronics,1,69.99,0.0,69.99,East,Paypal,Completed,2023,11,Nov,Q4
+ORD1652,2023-05-06,C0091,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,North,Debit Card,Completed,2023,5,May,Q2
+ORD1653,2023-04-18,C0190,Returning,P008,Water Bottle,Sports,3,19.99,0.0,59.97,West,Credit Card,Returned,2023,4,Apr,Q2
+ORD1654,2023-03-02,C0407,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,West,Paypal,Completed,2023,3,Mar,Q1
+ORD1655,2023-10-28,C0151,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.1,71.98,South,Gift Card,Completed,2023,10,Oct,Q4
+ORD1656,2023-11-11,C0199,Returning,P017,Vitamin C Serum,Beauty,5,22.99,0.1,103.45,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1657,2023-12-22,C0243,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.15,48.42,South,Paypal,Completed,2023,12,Dec,Q4
+ORD1658,2023-04-14,C0203,Returning,P008,Water Bottle,Sports,2,19.99,0.05,37.98,East,Debit Card,Completed,2023,4,Apr,Q2
+ORD1659,2023-10-09,C0044,Returning,P025,Webcam 1080p,Electronics,3,69.99,0.2,167.98,Central,Gift Card,Completed,2023,10,Oct,Q4
+ORD1660,2023-06-22,C0222,Vip,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.1,89.96,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1661,2023-04-30,C0184,New,P003,USB-C Charging Cable,Electronics,1,9.99,0.05,9.49,East,Paypal,Completed,2023,4,Apr,Q2
+ORD1662,2023-02-20,C0020,Vip,P012,Air Fryer,Home & Kitchen,5,89.99,0.0,449.95,East,Paypal,Completed,2023,2,Feb,Q1
+ORD1663,2023-12-28,C0438,Returning,P005,Mechanical Keyboard,Electronics,5,119.99,0.05,569.95,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1664,2023-01-07,C0390,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.15,39.08,South,Gift Card,Completed,2023,1,Jan,Q1
+ORD1665,2023-08-25,C0161,New,P003,USB-C Charging Cable,Electronics,2,9.99,0.15,16.98,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD1666,2023-01-16,C0448,Returning,P019,Hair Dryer,Beauty,2,49.99,0.05,94.98,East,Debit Card,Returned,2023,1,Jan,Q1
+ORD1667,2023-04-26,C0386,New,P022,Fiction Novel - Bestseller,Books,4,14.99,0.05,56.96,South,Paypal,Completed,2023,4,Apr,Q2
+ORD1668,2023-06-19,C0468,New,P020,Sunscreen SPF50,Beauty,5,14.99,0.15,63.71,Central,Bank Transfer,Cancelled,2023,6,Jun,Q2
+ORD1669,2023-04-07,C0292,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.05,227.96,North,Gift Card,Completed,2023,4,Apr,Q2
+ORD1670,2023-09-08,C0036,New,P007,Running Shoes,Sports,4,74.99,0.05,284.96,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1671,2023-07-08,C0168,Returning,P006,Yoga Mat,Sports,4,29.99,0.15,101.97,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD1672,2023-04-16,C0159,New,P007,Running Shoes,Sports,4,74.99,0.2,239.97,South,Gift Card,Completed,2023,4,Apr,Q2
+ORD1673,2023-12-17,C0004,New,P007,Running Shoes,Sports,2,74.99,0.2,119.98,Central,Debit Card,Completed,2023,12,Dec,Q4
+ORD1674,2023-08-24,C0378,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.05,47.49,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1675,2023-11-10,C0213,Returning,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1676,2023-02-18,C0123,Returning,P002,Bluetooth Speaker,Electronics,2,49.99,0.05,94.98,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1677,2023-09-10,C0284,Returning,P025,Webcam 1080p,Electronics,1,69.99,0.1,62.99,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1678,2023-08-19,C0260,New,P007,Running Shoes,Sports,1,74.99,0.2,59.99,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1679,2023-04-10,C0129,New,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,North,Credit Card,Completed,2023,4,Apr,Q2
+ORD1680,2023-10-08,C0487,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,North,Gift Card,Completed,2023,10,Oct,Q4
+ORD1681,2023-02-21,C0274,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,South,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1682,2023-07-03,C0018,Vip,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,Central,Credit Card,Completed,2023,7,Jul,Q3
+ORD1683,2023-08-16,C0025,New,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,North,Credit Card,Completed,2023,8,Aug,Q3
+ORD1684,2023-08-04,C0173,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.0,179.98,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1685,2023-01-23,C0418,New,P004,Laptop Stand,Electronics,3,34.99,0.1,94.47,Central,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1686,2023-08-08,C0055,Returning,P007,Running Shoes,Sports,3,74.99,0.1,202.47,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1687,2023-08-23,C0418,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.1,40.47,Central,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1688,2023-10-19,C0308,Vip,P004,Laptop Stand,Electronics,3,34.99,0.15,89.22,East,Paypal,Completed,2023,10,Oct,Q4
+ORD1689,2023-11-22,C0163,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD1690,2023-11-24,C0301,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,South,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1691,2023-01-31,C0152,Vip,P016,Moisturizing Face Cream,Beauty,2,18.99,0.0,37.98,Central,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1692,2023-06-18,C0330,Vip,P011,Coffee Maker,Home & Kitchen,1,59.99,0.15,50.99,East,Debit Card,Completed,2023,6,Jun,Q2
+ORD1693,2023-05-05,C0465,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,West,Credit Card,Completed,2023,5,May,Q2
+ORD1694,2023-03-06,C0282,Returning,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,South,Paypal,Completed,2023,3,Mar,Q1
+ORD1695,2023-05-06,C0128,New,P020,Sunscreen SPF50,Beauty,3,14.99,0.05,42.72,West,Credit Card,Completed,2023,5,May,Q2
+ORD1696,2023-07-04,C0242,New,P006,Yoga Mat,Sports,4,29.99,0.15,101.97,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD1697,2023-07-15,C0389,Vip,P003,USB-C Charging Cable,Electronics,3,9.99,0.0,29.97,East,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1698,2023-05-26,C0247,Returning,P020,Sunscreen SPF50,Beauty,1,14.99,0.1,13.49,South,Credit Card,Completed,2023,5,May,Q2
+ORD1699,2023-07-11,C0482,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.1,197.96,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1700,2023-03-05,C0084,New,P019,Hair Dryer,Beauty,2,49.99,0.15,84.98,East,Gift Card,Returned,2023,3,Mar,Q1
+ORD1701,2023-12-30,C0189,New,P023,Notebook 3-Pack,Office,1,11.99,0.15,10.19,North,Debit Card,Completed,2023,12,Dec,Q4
+ORD1702,2023-11-20,C0358,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.05,170.98,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD1703,2023-03-24,C0048,Returning,P025,Webcam 1080p,Electronics,4,69.99,0.15,237.97,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1704,2023-12-04,C0158,New,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1705,2023-09-09,C0397,Returning,P003,USB-C Charging Cable,Electronics,4,9.99,0.15,33.97,East,Paypal,Completed,2023,9,Sep,Q3
+ORD1706,2023-12-27,C0094,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,North,Paypal,Completed,2023,12,Dec,Q4
+ORD1707,2023-04-09,C0226,Returning,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD1709,2023-12-07,C0050,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1710,2023-11-06,C0350,New,P012,Air Fryer,Home & Kitchen,3,89.99,0.1,242.97,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD1711,2023-01-02,C0206,Returning,P023,Notebook 3-Pack,Office,2,11.99,0.0,23.98,South,Debit Card,Completed,2023,1,Jan,Q1
+ORD1712,2023-12-04,C0212,New,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,North,Debit Card,Cancelled,2023,12,Dec,Q4
+ORD1713,2023-02-11,C0338,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.15,16.14,Central,Gift Card,Completed,2023,2,Feb,Q1
+ORD1714,2023-09-16,C0408,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.05,18.04,West,Paypal,Completed,2023,9,Sep,Q3
+ORD1715,2023-09-04,C0125,Returning,P008,Water Bottle,Sports,2,19.99,0.0,39.98,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1716,2023-05-24,C0341,New,P009,Resistance Bands Set,Sports,4,15.99,0.0,63.96,West,Credit Card,Completed,2023,5,May,Q2
+ORD1717,2023-12-21,C0478,Returning,P008,Water Bottle,Sports,5,19.99,0.0,99.95,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1718,2023-04-25,C0045,New,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,North,Gift Card,Completed,2023,4,Apr,Q2
+ORD1719,2023-07-08,C0489,New,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1720,2023-12-14,C0267,Vip,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,East,Paypal,Completed,2023,12,Dec,Q4
+ORD1721,2023-12-26,C0159,New,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1722,2023-07-12,C0079,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,South,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1723,2023-07-20,C0468,New,P022,Fiction Novel - Bestseller,Books,2,14.99,0.0,29.98,East,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1724,2023-07-20,C0145,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD1725,2023-12-30,C0084,New,P021,Python Programming Book,Books,5,29.99,0.0,149.95,South,Paypal,Completed,2023,12,Dec,Q4
+ORD1726,2023-01-05,C0053,New,P019,Hair Dryer,Beauty,2,49.99,0.15,84.98,North,Credit Card,Returned,2023,1,Jan,Q1
+ORD1727,2023-11-29,C0497,Vip,P014,Knife Set,Home & Kitchen,2,54.99,0.15,93.48,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1728,2023-12-10,C0238,Returning,P025,Webcam 1080p,Electronics,4,69.99,0.05,265.96,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1729,2023-03-04,C0466,Returning,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,East,Credit Card,Completed,2023,3,Mar,Q1
+ORD1730,2023-10-31,C0331,New,P016,Moisturizing Face Cream,Beauty,4,18.99,0.05,72.16,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1731,2023-01-11,C0402,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.2,159.96,North,Paypal,Completed,2023,1,Jan,Q1
+ORD1732,2023-12-04,C0442,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,North,Paypal,Completed,2023,12,Dec,Q4
+ORD1733,2023-10-22,C0045,New,P006,Yoga Mat,Sports,5,29.99,0.05,142.45,Central,Debit Card,Completed,2023,10,Oct,Q4
+ORD1734,2023-03-29,C0001,New,P022,Fiction Novel - Bestseller,Books,2,14.99,0.05,28.48,East,Gift Card,Completed,2023,3,Mar,Q1
+ORD1735,2023-08-16,C0356,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.1,51.27,North,Paypal,Completed,2023,8,Aug,Q3
+ORD1736,2023-01-19,C0439,New,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,South,Gift Card,Completed,2023,1,Jan,Q1
+ORD1737,2023-08-05,C0134,New,P009,Resistance Bands Set,Sports,4,15.99,0.0,63.96,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1738,2023-10-02,C0376,New,P021,Python Programming Book,Books,3,29.99,0.0,89.97,Central,Gift Card,Completed,2023,10,Oct,Q4
+ORD1739,2023-03-25,C0162,New,P005,Mechanical Keyboard,Electronics,4,119.99,0.15,407.97,North,Gift Card,Completed,2023,3,Mar,Q1
+ORD1740,2023-07-28,C0046,New,P021,Python Programming Book,Books,3,29.99,0.1,80.97,East,Credit Card,Completed,2023,7,Jul,Q3
+ORD1741,2023-02-20,C0194,Vip,P008,Water Bottle,Sports,1,19.99,0.0,19.99,West,Credit Card,Completed,2023,2,Feb,Q1
+ORD1742,2023-09-28,C0444,Vip,P019,Hair Dryer,Beauty,3,49.99,0.05,142.47,West,Paypal,Completed,2023,9,Sep,Q3
+ORD1744,2023-12-03,C0291,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1745,2023-04-04,C0409,Vip,P012,Air Fryer,Home & Kitchen,4,89.99,0.05,341.96,South,Debit Card,Completed,2023,4,Apr,Q2
+ORD1746,2023-11-22,C0209,Vip,P010,Protein Powder 2lb,Sports,3,39.99,0.0,119.97,North,Paypal,Completed,2023,11,Nov,Q4
+ORD1747,2023-10-22,C0147,Returning,P024,Desk Organizer,Office,5,19.99,0.2,79.96,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1748,2023-09-03,C0347,New,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,North,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1749,2023-12-26,C0126,Returning,P012,Air Fryer,Home & Kitchen,5,89.99,0.0,449.95,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1750,2023-03-31,C0264,Returning,P005,Mechanical Keyboard,Electronics,3,119.99,0.0,359.97,North,Debit Card,Completed,2023,3,Mar,Q1
+ORD1751,2023-12-14,C0436,New,P018,Electric Toothbrush,Beauty,1,39.99,0.05,37.99,Central,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1752,2023-11-26,C0479,New,P002,Bluetooth Speaker,Electronics,4,49.99,0.2,159.97,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD1753,2023-02-24,C0096,Returning,P024,Desk Organizer,Office,4,19.99,0.1,71.96,Central,Gift Card,Completed,2023,2,Feb,Q1
+ORD1754,2023-03-20,C0004,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.05,36.08,West,Paypal,Completed,2023,3,Mar,Q1
+ORD1755,2023-12-03,C0072,Returning,P006,Yoga Mat,Sports,3,29.99,0.15,76.47,North,Paypal,Completed,2023,12,Dec,Q4
+ORD1756,2023-05-26,C0216,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,East,Credit Card,Completed,2023,5,May,Q2
+ORD1757,2023-08-04,C0410,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.1,34.18,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1758,2023-01-11,C0257,New,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,Central,Credit Card,Completed,2023,1,Jan,Q1
+ORD1759,2023-08-11,C0249,Vip,P010,Protein Powder 2lb,Sports,1,39.99,0.15,33.99,South,Debit Card,Completed,2023,8,Aug,Q3
+ORD1760,2023-12-25,C0102,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD1761,2023-04-28,C0020,Vip,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,North,Credit Card,Completed,2023,4,Apr,Q2
+ORD1762,2023-07-14,C0359,Returning,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,North,Debit Card,Completed,2023,7,Jul,Q3
+ORD1763,2023-02-26,C0483,New,P009,Resistance Bands Set,Sports,3,15.99,0.15,40.77,North,Credit Card,Completed,2023,2,Feb,Q1
+ORD1764,2023-12-05,C0147,Returning,P007,Running Shoes,Sports,4,74.99,0.05,284.96,West,Debit Card,Completed,2023,12,Dec,Q4
+ORD1765,2023-06-21,C0343,Returning,P004,Laptop Stand,Electronics,1,34.99,0.0,34.99,Central,Gift Card,Completed,2023,6,Jun,Q2
+ORD1766,2023-11-06,C0142,Returning,P021,Python Programming Book,Books,2,29.99,0.15,50.98,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD1767,2023-12-02,C0361,Vip,P007,Running Shoes,Sports,4,74.99,0.0,299.96,West,Paypal,Completed,2023,12,Dec,Q4
+ORD1768,2023-01-23,C0282,Returning,P014,Knife Set,Home & Kitchen,3,54.99,0.1,148.47,West,Credit Card,Completed,2023,1,Jan,Q1
+ORD1769,2023-09-05,C0405,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,North,Gift Card,Completed,2023,9,Sep,Q3
+ORD1770,2023-12-22,C0254,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1771,2023-11-07,C0002,Vip,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,Central,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1772,2023-09-26,C0152,Vip,P008,Water Bottle,Sports,3,19.99,0.0,59.97,North,Paypal,Completed,2023,9,Sep,Q3
+ORD1773,2023-04-18,C0333,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.1,242.97,East,Paypal,Completed,2023,4,Apr,Q2
+ORD1774,2023-05-31,C0321,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.1,44.99,North,Gift Card,Completed,2023,5,May,Q2
+ORD1775,2023-12-03,C0481,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1776,2023-10-10,C0113,Returning,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.05,71.22,West,Paypal,Completed,2023,10,Oct,Q4
+ORD1777,2023-08-17,C0223,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1778,2023-01-11,C0419,Vip,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,West,Credit Card,Completed,2023,1,Jan,Q1
+ORD1779,2023-09-27,C0414,Returning,P025,Webcam 1080p,Electronics,1,69.99,0.0,69.99,North,Paypal,Completed,2023,9,Sep,Q3
+ORD1780,2023-05-18,C0308,Vip,P021,Python Programming Book,Books,1,29.99,0.0,29.99,East,Credit Card,Returned,2023,5,May,Q2
+ORD1781,2023-04-14,C0289,New,P025,Webcam 1080p,Electronics,4,69.99,0.0,279.96,Central,Debit Card,Completed,2023,4,Apr,Q2
+ORD1782,2023-11-18,C0423,Returning,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1783,2023-01-13,C0076,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.05,128.22,North,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1784,2023-04-25,C0183,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.1,35.99,North,Gift Card,Completed,2023,4,Apr,Q2
+ORD1785,2023-03-19,C0172,New,P017,Vitamin C Serum,Beauty,5,22.99,0.0,114.95,East,Gift Card,Completed,2023,3,Mar,Q1
+ORD1786,2023-05-27,C0139,Returning,P004,Laptop Stand,Electronics,4,34.99,0.1,125.96,North,Credit Card,Completed,2023,5,May,Q2
+ORD1787,2023-03-17,C0229,New,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.0,179.96,South,Credit Card,Completed,2023,3,Mar,Q1
+ORD1788,2023-06-30,C0247,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.1,197.96,West,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1789,2023-10-09,C0253,New,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1790,2023-12-26,C0002,Vip,P012,Air Fryer,Home & Kitchen,2,89.99,0.0,179.98,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1791,2023-06-28,C0420,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.05,132.98,West,Paypal,Completed,2023,6,Jun,Q2
+ORD1792,2023-12-27,C0014,Vip,P024,Desk Organizer,Office,4,19.99,0.1,71.96,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1793,2023-03-22,C0073,New,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,South,Paypal,Completed,2023,3,Mar,Q1
+ORD1794,2023-06-03,C0173,Returning,P024,Desk Organizer,Office,4,19.99,0.0,79.96,North,Gift Card,Completed,2023,6,Jun,Q2
+ORD1795,2023-03-30,C0203,Returning,P001,Wireless Headphones,Electronics,4,89.99,0.2,287.97,Central,Debit Card,Completed,2023,3,Mar,Q1
+ORD1796,2023-12-30,C0140,Returning,P006,Yoga Mat,Sports,1,29.99,0.15,25.49,Central,Credit Card,Cancelled,2023,12,Dec,Q4
+ORD1797,2023-04-23,C0500,Returning,P024,Desk Organizer,Office,5,19.99,0.0,99.95,West,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1798,2023-03-26,C0332,Returning,P012,Air Fryer,Home & Kitchen,4,89.99,0.0,359.96,East,Credit Card,Completed,2023,3,Mar,Q1
+ORD1799,2023-05-03,C0055,Returning,P018,Electric Toothbrush,Beauty,1,39.99,0.0,39.99,Central,Paypal,Completed,2023,5,May,Q2
+ORD1800,2023-05-04,C0290,New,P019,Hair Dryer,Beauty,1,49.99,0.2,39.99,North,Debit Card,Completed,2023,5,May,Q2
+ORD1801,2023-09-14,C0201,New,P025,Webcam 1080p,Electronics,3,69.99,0.0,209.97,Central,Credit Card,Completed,2023,9,Sep,Q3
+ORD1802,2023-03-18,C0245,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,North,Paypal,Completed,2023,3,Mar,Q1
+ORD1803,2023-12-01,C0083,New,P023,Notebook 3-Pack,Office,5,11.99,0.1,53.96,Central,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1804,2023-12-16,C0313,Returning,P007,Running Shoes,Sports,5,74.99,0.0,374.95,North,Credit Card,Returned,2023,12,Dec,Q4
+ORD1805,2023-06-08,C0256,New,P003,USB-C Charging Cable,Electronics,1,9.99,0.2,7.99,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1806,2023-07-06,C0092,Returning,P003,USB-C Charging Cable,Electronics,4,9.99,0.05,37.96,West,Paypal,Cancelled,2023,7,Jul,Q3
+ORD1807,2023-09-07,C0206,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1808,2023-09-17,C0022,Vip,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,North,Paypal,Completed,2023,9,Sep,Q3
+ORD1809,2023-02-23,C0292,Returning,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,East,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1810,2023-08-27,C0375,Returning,P006,Yoga Mat,Sports,1,29.99,0.15,25.49,East,Debit Card,Completed,2023,8,Aug,Q3
+ORD1811,2023-11-06,C0380,Vip,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1812,2023-11-24,C0017,New,P019,Hair Dryer,Beauty,5,49.99,0.15,212.46,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1813,2023-01-28,C0488,Returning,P001,Wireless Headphones,Electronics,4,89.99,0.05,341.96,East,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1814,2023-02-11,C0232,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,North,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1815,2023-06-02,C0483,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.2,287.97,West,Debit Card,Completed,2023,6,Jun,Q2
+ORD1816,2023-12-21,C0288,New,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,East,Debit Card,Completed,2023,12,Dec,Q4
+ORD1817,2023-01-08,C0479,New,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.2,39.98,West,Debit Card,Completed,2023,1,Jan,Q1
+ORD1818,2023-02-19,C0097,Returning,P024,Desk Organizer,Office,4,19.99,0.0,79.96,South,Gift Card,Completed,2023,2,Feb,Q1
+ORD1819,2023-01-08,C0009,New,P012,Air Fryer,Home & Kitchen,3,89.99,0.05,256.47,West,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1820,2023-07-30,C0219,Returning,P018,Electric Toothbrush,Beauty,5,39.99,0.1,179.96,South,Gift Card,Completed,2023,7,Jul,Q3
+ORD1821,2023-11-01,C0196,New,P014,Knife Set,Home & Kitchen,3,54.99,0.15,140.22,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD1822,2023-02-23,C0316,Returning,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,North,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1823,2023-09-15,C0342,Returning,P002,Bluetooth Speaker,Electronics,3,49.99,0.15,127.47,North,Paypal,Completed,2023,9,Sep,Q3
+ORD1824,2023-08-26,C0361,Vip,P021,Python Programming Book,Books,4,29.99,0.0,119.96,East,Debit Card,Returned,2023,8,Aug,Q3
+ORD1825,2023-08-01,C0079,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.1,242.97,South,Gift Card,Completed,2023,8,Aug,Q3
+ORD1826,2023-07-20,C0202,Returning,P021,Python Programming Book,Books,1,29.99,0.15,25.49,South,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1827,2023-06-12,C0119,Returning,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1828,2023-04-15,C0224,New,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,North,Gift Card,Completed,2023,4,Apr,Q2
+ORD1829,2023-07-15,C0067,Returning,P024,Desk Organizer,Office,4,19.99,0.1,71.96,South,Gift Card,Completed,2023,7,Jul,Q3
+ORD1830,2023-12-04,C0479,New,P003,USB-C Charging Cable,Electronics,2,9.99,0.0,19.98,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1831,2023-03-04,C0135,Returning,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1832,2023-01-12,C0492,Vip,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,West,Paypal,Completed,2023,1,Jan,Q1
+ORD1833,2023-04-03,C0338,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,Central,Gift Card,Completed,2023,4,Apr,Q2
+ORD1834,2023-10-07,C0380,Vip,P017,Vitamin C Serum,Beauty,3,22.99,0.0,68.97,Central,Paypal,Completed,2023,10,Oct,Q4
+ORD1835,2023-01-16,C0043,New,P008,Water Bottle,Sports,2,19.99,0.05,37.98,Central,Debit Card,Completed,2023,1,Jan,Q1
+ORD1836,2023-09-11,C0473,New,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.05,85.48,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1837,2023-10-28,C0489,New,P007,Running Shoes,Sports,4,74.99,0.15,254.97,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD1838,2023-08-08,C0192,Returning,P012,Air Fryer,Home & Kitchen,1,89.99,0.2,71.99,Central,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1839,2023-09-29,C0059,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.1,161.98,South,Debit Card,Completed,2023,9,Sep,Q3
+ORD1840,2023-07-10,C0063,New,P011,Coffee Maker,Home & Kitchen,1,59.99,0.1,53.99,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD1841,2023-07-17,C0270,Returning,P007,Running Shoes,Sports,2,74.99,0.0,149.98,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD1842,2023-11-27,C0223,Returning,P025,Webcam 1080p,Electronics,3,69.99,0.1,188.97,North,Debit Card,Completed,2023,11,Nov,Q4
+ORD1843,2023-08-04,C0088,Returning,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.1,112.45,North,Gift Card,Completed,2023,8,Aug,Q3
+ORD1844,2023-05-26,C0019,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,West,Debit Card,Completed,2023,5,May,Q2
+ORD1845,2023-05-21,C0205,Returning,P012,Air Fryer,Home & Kitchen,1,89.99,0.1,80.99,West,Bank Transfer,Completed,2023,5,May,Q2
+ORD1846,2023-11-13,C0025,New,P008,Water Bottle,Sports,1,19.99,0.0,19.99,West,Paypal,Completed,2023,11,Nov,Q4
+ORD1847,2023-03-29,C0462,New,P024,Desk Organizer,Office,3,19.99,0.0,59.97,North,Credit Card,Returned,2023,3,Mar,Q1
+ORD1848,2023-02-08,C0314,Vip,P023,Notebook 3-Pack,Office,4,11.99,0.05,45.56,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1849,2023-12-09,C0124,Returning,P017,Vitamin C Serum,Beauty,5,22.99,0.2,91.96,West,Paypal,Completed,2023,12,Dec,Q4
+ORD1850,2023-02-17,C0365,Vip,P010,Protein Powder 2lb,Sports,1,39.99,0.1,35.99,South,Credit Card,Completed,2023,2,Feb,Q1
+ORD1851,2023-01-31,C0111,Vip,P022,Fiction Novel - Bestseller,Books,4,14.99,0.15,50.97,Central,Gift Card,Completed,2023,1,Jan,Q1
+ORD1852,2023-12-02,C0055,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1853,2023-04-07,C0085,Returning,P014,Knife Set,Home & Kitchen,3,54.99,0.0,164.97,South,Credit Card,Completed,2023,4,Apr,Q2
+ORD1854,2023-08-24,C0244,Returning,P001,Wireless Headphones,Electronics,5,89.99,0.2,359.96,East,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1855,2023-04-19,C0221,Returning,P017,Vitamin C Serum,Beauty,5,22.99,0.1,103.45,West,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1856,2023-04-10,C0091,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.05,213.7,North,Paypal,Completed,2023,4,Apr,Q2
+ORD1857,2023-02-26,C0459,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.05,47.49,Central,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1858,2023-07-20,C0376,New,P008,Water Bottle,Sports,3,19.99,0.2,47.98,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD1859,2023-02-18,C0319,New,P023,Notebook 3-Pack,Office,4,11.99,0.05,45.56,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1860,2023-04-06,C0073,New,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.2,19.99,North,Paypal,Completed,2023,4,Apr,Q2
+ORD1861,2023-12-14,C0305,New,P001,Wireless Headphones,Electronics,3,89.99,0.2,215.98,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1862,2023-09-26,C0076,Returning,P025,Webcam 1080p,Electronics,1,69.99,0.0,69.99,East,Gift Card,Completed,2023,9,Sep,Q3
+ORD1863,2023-05-10,C0424,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.05,256.47,Central,Bank Transfer,Completed,2023,5,May,Q2
+ORD1864,2023-02-27,C0373,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,South,Debit Card,Cancelled,2023,2,Feb,Q1
+ORD1865,2023-09-12,C0380,Vip,P019,Hair Dryer,Beauty,4,49.99,0.1,179.96,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1866,2023-12-14,C0491,Returning,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.0,124.95,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1867,2023-05-22,C0297,Returning,P002,Bluetooth Speaker,Electronics,5,49.99,0.1,224.96,Central,Debit Card,Completed,2023,5,May,Q2
+ORD1868,2023-05-28,C0256,New,P001,Wireless Headphones,Electronics,2,89.99,0.2,143.98,Central,Paypal,Completed,2023,5,May,Q2
+ORD1869,2023-06-05,C0410,New,P003,USB-C Charging Cable,Electronics,3,9.99,0.0,29.97,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD1870,2023-09-08,C0181,New,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,Central,Gift Card,Completed,2023,9,Sep,Q3
+ORD1871,2023-05-19,C0101,Vip,P024,Desk Organizer,Office,4,19.99,0.0,79.96,South,Bank Transfer,Completed,2023,5,May,Q2
+ORD1872,2023-08-05,C0458,Vip,P004,Laptop Stand,Electronics,3,34.99,0.05,99.72,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1873,2023-04-13,C0284,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.05,104.48,West,Gift Card,Completed,2023,4,Apr,Q2
+ORD1874,2023-04-04,C0050,New,P014,Knife Set,Home & Kitchen,2,54.99,0.2,87.98,East,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1875,2023-07-01,C0493,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.2,175.97,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD1876,2023-10-25,C0318,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.05,569.95,North,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1877,2023-09-23,C0044,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.05,47.49,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD1878,2023-10-17,C0443,New,P011,Coffee Maker,Home & Kitchen,1,59.99,0.0,59.99,North,Paypal,Completed,2023,10,Oct,Q4
+ORD1879,2023-09-22,C0496,Returning,P024,Desk Organizer,Office,4,19.99,0.0,79.96,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1880,2023-11-16,C0035,Returning,P004,Laptop Stand,Electronics,1,34.99,0.0,34.99,South,Credit Card,Completed,2023,11,Nov,Q4
+ORD1881,2023-08-31,C0228,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.0,91.96,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1882,2023-10-07,C0349,New,P020,Sunscreen SPF50,Beauty,4,14.99,0.0,59.96,South,Paypal,Completed,2023,10,Oct,Q4
+ORD1883,2023-10-07,C0149,New,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,West,Bank Transfer,Returned,2023,10,Oct,Q4
+ORD1884,2023-12-24,C0214,Vip,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.0,99.96,North,Gift Card,Completed,2023,12,Dec,Q4
+ORD1885,2023-06-05,C0458,Vip,P021,Python Programming Book,Books,5,29.99,0.2,119.96,West,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1886,2023-05-22,C0184,New,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,North,Paypal,Completed,2023,5,May,Q2
+ORD1887,2023-12-02,C0369,Vip,P021,Python Programming Book,Books,5,29.99,0.1,134.95,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1888,2023-11-27,C0311,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.05,36.08,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1889,2023-11-13,C0024,Vip,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD1890,2023-05-02,C0373,New,P006,Yoga Mat,Sports,4,29.99,0.15,101.97,North,Credit Card,Completed,2023,5,May,Q2
+ORD1891,2023-11-07,C0473,New,P001,Wireless Headphones,Electronics,2,89.99,0.1,161.98,Central,Gift Card,Completed,2023,11,Nov,Q4
+ORD1892,2023-04-13,C0225,Vip,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,South,Credit Card,Completed,2023,4,Apr,Q2
+ORD1893,2023-10-26,C0050,New,P022,Fiction Novel - Bestseller,Books,2,14.99,0.0,29.98,West,Gift Card,Completed,2023,10,Oct,Q4
+ORD1894,2023-06-24,C0491,Returning,P024,Desk Organizer,Office,5,19.99,0.2,79.96,Central,Debit Card,Completed,2023,6,Jun,Q2
+ORD1895,2023-07-02,C0437,Vip,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,Central,Credit Card,Completed,2023,7,Jul,Q3
+ORD1896,2023-06-02,C0119,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.1,17.09,East,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD1897,2023-12-27,C0496,Returning,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD1898,2023-06-09,C0280,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.2,39.99,North,Debit Card,Returned,2023,6,Jun,Q2
+ORD1899,2023-08-04,C0455,New,P011,Coffee Maker,Home & Kitchen,1,59.99,0.0,59.99,North,Paypal,Completed,2023,8,Aug,Q3
+ORD1900,2023-09-10,C0464,Returning,P019,Hair Dryer,Beauty,5,49.99,0.0,249.95,Central,Credit Card,Completed,2023,9,Sep,Q3
+ORD1901,2023-10-10,C0139,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.0,119.99,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1902,2023-04-27,C0014,Vip,P002,Bluetooth Speaker,Electronics,2,49.99,0.15,84.98,North,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1903,2023-10-09,C0061,Returning,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.1,112.45,South,Paypal,Completed,2023,10,Oct,Q4
+ORD1904,2023-04-27,C0455,New,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,North,Credit Card,Cancelled,2023,4,Apr,Q2
+ORD1905,2023-01-30,C0145,Returning,P006,Yoga Mat,Sports,1,29.99,0.1,26.99,East,Paypal,Completed,2023,1,Jan,Q1
+ORD1906,2023-11-07,C0063,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,East,Paypal,Completed,2023,11,Nov,Q4
+ORD1907,2023-05-06,C0164,Returning,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,Central,Bank Transfer,Completed,2023,5,May,Q2
+ORD1908,2023-05-24,C0431,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,South,Credit Card,Completed,2023,5,May,Q2
+ORD1909,2023-11-29,C0011,New,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD1910,2023-07-16,C0197,New,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.0,179.96,Central,Credit Card,Completed,2023,7,Jul,Q3
+ORD1911,2023-12-05,C0391,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD1912,2023-11-15,C0401,New,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD1913,2023-08-26,C0291,New,P024,Desk Organizer,Office,5,19.99,0.05,94.95,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1914,2023-01-08,C0487,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,Central,Bank Transfer,Cancelled,2023,1,Jan,Q1
+ORD1915,2023-07-05,C0401,New,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,East,Paypal,Completed,2023,7,Jul,Q3
+ORD1916,2023-08-16,C0005,Returning,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.0,99.96,South,Bank Transfer,Returned,2023,8,Aug,Q3
+ORD1917,2023-02-10,C0283,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,East,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1918,2023-03-07,C0076,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,Central,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1919,2023-10-24,C0368,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,North,Debit Card,Returned,2023,10,Oct,Q4
+ORD1920,2023-11-04,C0040,Returning,P004,Laptop Stand,Electronics,5,34.99,0.2,139.96,Central,Debit Card,Completed,2023,11,Nov,Q4
+ORD1921,2023-12-15,C0219,Returning,P021,Python Programming Book,Books,3,29.99,0.0,89.97,West,Debit Card,Completed,2023,12,Dec,Q4
+ORD1922,2023-03-24,C0477,Returning,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,Central,Gift Card,Completed,2023,3,Mar,Q1
+ORD1923,2023-12-31,C0194,Vip,P007,Running Shoes,Sports,5,74.99,0.0,374.95,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD1924,2023-10-22,C0215,New,P024,Desk Organizer,Office,5,19.99,0.0,99.95,West,Gift Card,Completed,2023,10,Oct,Q4
+ORD1925,2023-09-24,C0100,New,P009,Resistance Bands Set,Sports,5,15.99,0.05,75.95,East,Paypal,Completed,2023,9,Sep,Q3
+ORD1926,2023-08-22,C0355,New,P004,Laptop Stand,Electronics,2,34.99,0.2,55.98,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1927,2023-09-16,C0335,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.0,359.96,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1928,2023-12-07,C0408,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.1,43.17,South,Gift Card,Completed,2023,12,Dec,Q4
+ORD1929,2023-09-11,C0102,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.2,111.98,Central,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1930,2023-02-21,C0427,New,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,Central,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD1931,2023-08-05,C0357,Returning,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1932,2023-11-08,C0024,Vip,P024,Desk Organizer,Office,1,19.99,0.1,17.99,West,Debit Card,Returned,2023,11,Nov,Q4
+ORD1933,2023-09-18,C0304,New,P001,Wireless Headphones,Electronics,5,89.99,0.1,404.95,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD1934,2023-10-29,C0050,New,P025,Webcam 1080p,Electronics,2,69.99,0.05,132.98,Central,Gift Card,Completed,2023,10,Oct,Q4
+ORD1935,2023-08-07,C0164,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,South,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1936,2023-09-23,C0161,New,P020,Sunscreen SPF50,Beauty,1,14.99,0.1,13.49,West,Paypal,Completed,2023,9,Sep,Q3
+ORD1937,2023-03-28,C0311,New,P009,Resistance Bands Set,Sports,1,15.99,0.0,15.99,Central,Paypal,Completed,2023,3,Mar,Q1
+ORD1938,2023-10-04,C0004,New,P007,Running Shoes,Sports,4,74.99,0.0,299.96,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD1939,2023-09-24,C0152,Vip,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.0,24.99,South,Debit Card,Completed,2023,9,Sep,Q3
+ORD1940,2023-12-09,C0412,New,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD1941,2023-11-19,C0398,Returning,P022,Fiction Novel - Bestseller,Books,1,14.99,0.1,13.49,Central,Debit Card,Completed,2023,11,Nov,Q4
+ORD1942,2023-12-05,C0019,Returning,P021,Python Programming Book,Books,1,29.99,0.0,29.99,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1943,2023-08-29,C0376,New,P006,Yoga Mat,Sports,4,29.99,0.05,113.96,Central,Paypal,Completed,2023,8,Aug,Q3
+ORD1944,2023-01-02,C0286,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,Central,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1945,2023-11-20,C0179,New,P021,Python Programming Book,Books,4,29.99,0.0,119.96,West,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1946,2023-11-19,C0279,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.05,341.96,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1947,2023-08-17,C0218,Returning,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,West,Paypal,Completed,2023,8,Aug,Q3
+ORD1948,2023-09-08,C0121,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.05,14.24,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD1949,2023-07-30,C0218,Returning,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.05,94.96,East,Credit Card,Completed,2023,7,Jul,Q3
+ORD1950,2023-06-07,C0294,New,P008,Water Bottle,Sports,2,19.99,0.0,39.98,Central,Debit Card,Completed,2023,6,Jun,Q2
+ORD1951,2023-10-11,C0266,New,P002,Bluetooth Speaker,Electronics,2,49.99,0.1,89.98,West,Paypal,Completed,2023,10,Oct,Q4
+ORD1952,2023-07-11,C0284,Returning,P007,Running Shoes,Sports,2,74.99,0.0,149.98,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD1953,2023-01-22,C0013,Vip,P010,Protein Powder 2lb,Sports,2,39.99,0.0,79.98,West,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD1954,2023-02-09,C0361,Vip,P024,Desk Organizer,Office,4,19.99,0.0,79.96,South,Credit Card,Completed,2023,2,Feb,Q1
+ORD1955,2023-08-06,C0155,Returning,P001,Wireless Headphones,Electronics,3,89.99,0.2,215.98,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1956,2023-05-30,C0496,Returning,P008,Water Bottle,Sports,4,19.99,0.05,75.96,South,Bank Transfer,Completed,2023,5,May,Q2
+ORD1957,2023-08-20,C0204,New,P001,Wireless Headphones,Electronics,2,89.99,0.2,143.98,East,Paypal,Completed,2023,8,Aug,Q3
+ORD1958,2023-09-08,C0073,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.2,31.97,North,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD1959,2023-05-10,C0173,Returning,P024,Desk Organizer,Office,2,19.99,0.0,39.98,North,Debit Card,Completed,2023,5,May,Q2
+ORD1960,2023-12-20,C0407,New,P018,Electric Toothbrush,Beauty,4,39.99,0.2,127.97,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD1961,2023-07-12,C0083,New,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD1962,2023-09-11,C0250,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.15,39.08,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD1963,2023-09-25,C0289,New,P012,Air Fryer,Home & Kitchen,2,89.99,0.0,179.98,East,Gift Card,Completed,2023,9,Sep,Q3
+ORD1964,2023-11-06,C0108,Returning,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.0,74.97,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1965,2023-04-02,C0003,Vip,P003,USB-C Charging Cable,Electronics,3,9.99,0.0,29.97,North,Credit Card,Completed,2023,4,Apr,Q2
+ORD1966,2023-11-16,C0035,Returning,P006,Yoga Mat,Sports,3,29.99,0.0,89.97,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD1967,2023-07-08,C0479,New,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,East,Paypal,Completed,2023,7,Jul,Q3
+ORD1968,2023-05-15,C0409,Vip,P005,Mechanical Keyboard,Electronics,5,119.99,0.15,509.96,East,Gift Card,Completed,2023,5,May,Q2
+ORD1969,2023-12-09,C0087,New,P007,Running Shoes,Sports,1,74.99,0.0,74.99,South,Paypal,Cancelled,2023,12,Dec,Q4
+ORD1970,2023-03-26,C0166,Returning,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,West,Debit Card,Completed,2023,3,Mar,Q1
+ORD1971,2023-06-04,C0124,Returning,P004,Laptop Stand,Electronics,5,34.99,0.15,148.71,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD1972,2023-06-12,C0432,Returning,P020,Sunscreen SPF50,Beauty,2,14.99,0.0,29.98,West,Gift Card,Returned,2023,6,Jun,Q2
+ORD1973,2023-08-15,C0351,New,P009,Resistance Bands Set,Sports,1,15.99,0.15,13.59,West,Debit Card,Completed,2023,8,Aug,Q3
+ORD1974,2023-08-06,C0449,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.15,67.98,South,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1975,2023-07-04,C0301,New,P001,Wireless Headphones,Electronics,3,89.99,0.1,242.97,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD1976,2023-05-20,C0329,New,P009,Resistance Bands Set,Sports,4,15.99,0.15,54.37,North,Gift Card,Completed,2023,5,May,Q2
+ORD1977,2023-11-20,C0243,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,South,Paypal,Completed,2023,11,Nov,Q4
+ORD1978,2023-03-09,C0029,New,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,South,Gift Card,Completed,2023,3,Mar,Q1
+ORD1979,2023-01-09,C0435,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,Central,Credit Card,Completed,2023,1,Jan,Q1
+ORD1980,2023-12-07,C0343,Returning,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,East,Credit Card,Completed,2023,12,Dec,Q4
+ORD1981,2023-03-30,C0312,Vip,P009,Resistance Bands Set,Sports,2,15.99,0.15,27.18,North,Debit Card,Completed,2023,3,Mar,Q1
+ORD1982,2023-05-21,C0175,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,North,Paypal,Completed,2023,5,May,Q2
+ORD1983,2023-02-14,C0321,Returning,P019,Hair Dryer,Beauty,1,49.99,0.0,49.99,North,Paypal,Completed,2023,2,Feb,Q1
+ORD1984,2023-03-09,C0362,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,South,Debit Card,Completed,2023,3,Mar,Q1
+ORD1985,2023-04-13,C0133,New,P010,Protein Powder 2lb,Sports,4,39.99,0.05,151.96,Central,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD1986,2023-11-20,C0019,Returning,P006,Yoga Mat,Sports,5,29.99,0.15,127.46,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD1987,2023-11-27,C0107,Returning,P010,Protein Powder 2lb,Sports,3,39.99,0.05,113.97,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD1988,2023-09-22,C0244,Returning,P006,Yoga Mat,Sports,2,29.99,0.2,47.98,Central,Credit Card,Completed,2023,9,Sep,Q3
+ORD1989,2023-11-19,C0082,New,P001,Wireless Headphones,Electronics,4,89.99,0.2,287.97,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD1990,2023-03-25,C0386,New,P006,Yoga Mat,Sports,1,29.99,0.2,23.99,West,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD1991,2023-11-04,C0206,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,Central,Credit Card,Returned,2023,11,Nov,Q4
+ORD1992,2023-08-04,C0489,New,P009,Resistance Bands Set,Sports,5,15.99,0.15,67.96,East,Gift Card,Completed,2023,8,Aug,Q3
+ORD1993,2023-12-24,C0488,Returning,P007,Running Shoes,Sports,5,74.99,0.0,374.95,North,Debit Card,Completed,2023,12,Dec,Q4
+ORD1994,2023-08-23,C0001,New,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.0,49.98,South,Paypal,Completed,2023,8,Aug,Q3
+ORD1995,2023-08-12,C0079,Returning,P008,Water Bottle,Sports,5,19.99,0.1,89.95,Central,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD1996,2023-12-24,C0343,Returning,P016,Moisturizing Face Cream,Beauty,4,18.99,0.2,60.77,South,Debit Card,Completed,2023,12,Dec,Q4
+ORD1997,2023-03-10,C0460,Vip,P011,Coffee Maker,Home & Kitchen,3,59.99,0.15,152.97,Central,Credit Card,Completed,2023,3,Mar,Q1
+ORD1998,2023-07-08,C0422,Vip,P017,Vitamin C Serum,Beauty,1,22.99,0.15,19.54,South,Credit Card,Completed,2023,7,Jul,Q3
+ORD1999,2023-04-19,C0174,New,P003,USB-C Charging Cable,Electronics,4,9.99,0.0,39.96,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD2000,2023-08-04,C0350,New,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,North,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD2001,2023-01-07,C0295,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.15,509.96,West,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD2002,2023-01-28,C0380,Vip,P009,Resistance Bands Set,Sports,1,15.99,0.2,12.79,Central,Debit Card,Completed,2023,1,Jan,Q1
+ORD2003,2023-08-06,C0446,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.0,44.99,East,Paypal,Completed,2023,8,Aug,Q3
+ORD2004,2023-08-21,C0145,Returning,P015,Scented Candle Pack,Home & Kitchen,1,24.99,0.0,24.99,Central,Debit Card,Completed,2023,8,Aug,Q3
+ORD2005,2023-05-10,C0152,Vip,P022,Fiction Novel - Bestseller,Books,1,14.99,0.05,14.24,East,Debit Card,Completed,2023,5,May,Q2
+ORD2006,2023-11-22,C0183,Returning,P004,Laptop Stand,Electronics,1,34.99,0.15,29.74,South,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2007,2023-12-19,C0421,Returning,P024,Desk Organizer,Office,5,19.99,0.2,79.96,Central,Credit Card,Completed,2023,12,Dec,Q4
+ORD2008,2023-07-15,C0041,Returning,P024,Desk Organizer,Office,3,19.99,0.05,56.97,East,Credit Card,Completed,2023,7,Jul,Q3
+ORD2009,2023-06-05,C0438,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,West,Debit Card,Completed,2023,6,Jun,Q2
+ORD2010,2023-12-19,C0257,New,P009,Resistance Bands Set,Sports,1,15.99,0.15,13.59,West,Paypal,Completed,2023,12,Dec,Q4
+ORD2011,2023-12-03,C0237,Returning,P009,Resistance Bands Set,Sports,5,15.99,0.1,71.95,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD2012,2023-11-10,C0312,Vip,P023,Notebook 3-Pack,Office,4,11.99,0.15,40.77,Central,Credit Card,Completed,2023,11,Nov,Q4
+ORD2013,2023-06-25,C0422,Vip,P012,Air Fryer,Home & Kitchen,4,89.99,0.0,359.96,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD2014,2023-05-11,C0437,Vip,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,South,Gift Card,Completed,2023,5,May,Q2
+ORD2015,2023-07-09,C0162,New,P025,Webcam 1080p,Electronics,4,69.99,0.2,223.97,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD2016,2023-08-09,C0012,New,P025,Webcam 1080p,Electronics,3,69.99,0.2,167.98,West,Gift Card,Cancelled,2023,8,Aug,Q3
+ORD2017,2023-03-05,C0109,Vip,P007,Running Shoes,Sports,1,74.99,0.05,71.24,West,Gift Card,Completed,2023,3,Mar,Q1
+ORD2018,2023-07-29,C0215,New,P007,Running Shoes,Sports,5,74.99,0.05,356.2,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD2019,2023-10-02,C0440,New,P008,Water Bottle,Sports,4,19.99,0.2,63.97,South,Paypal,Completed,2023,10,Oct,Q4
+ORD2020,2023-07-24,C0425,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.2,95.98,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2021,2023-08-03,C0015,New,P021,Python Programming Book,Books,5,29.99,0.0,149.95,Central,Gift Card,Completed,2023,8,Aug,Q3
+ORD2022,2023-06-16,C0292,Returning,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,West,Gift Card,Returned,2023,6,Jun,Q2
+ORD2023,2023-03-24,C0448,Returning,P024,Desk Organizer,Office,2,19.99,0.0,39.98,South,Debit Card,Completed,2023,3,Mar,Q1
+ORD2024,2023-08-24,C0228,Returning,P020,Sunscreen SPF50,Beauty,2,14.99,0.0,29.98,Central,Debit Card,Returned,2023,8,Aug,Q3
+ORD2025,2023-03-23,C0493,Returning,P024,Desk Organizer,Office,1,19.99,0.0,19.99,Central,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD2026,2023-07-17,C0491,Returning,P014,Knife Set,Home & Kitchen,3,54.99,0.0,164.97,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2027,2023-01-31,C0425,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.1,40.49,West,Bank Transfer,Completed,2023,1,Jan,Q1
+ORD2028,2023-03-05,C0389,Vip,P009,Resistance Bands Set,Sports,5,15.99,0.0,79.95,South,Paypal,Completed,2023,3,Mar,Q1
+ORD2029,2023-09-05,C0169,New,P004,Laptop Stand,Electronics,1,34.99,0.2,27.99,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD2030,2023-12-25,C0305,New,P009,Resistance Bands Set,Sports,1,15.99,0.0,15.99,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD2031,2023-06-06,C0345,Vip,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.0,74.97,East,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD2032,2023-10-26,C0007,New,P019,Hair Dryer,Beauty,3,49.99,0.1,134.97,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD2033,2023-11-13,C0330,Vip,P012,Air Fryer,Home & Kitchen,2,89.99,0.1,161.98,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD2034,2023-09-04,C0008,Returning,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.1,40.49,Central,Credit Card,Completed,2023,9,Sep,Q3
+ORD2035,2023-11-29,C0236,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,Central,Paypal,Completed,2023,11,Nov,Q4
+ORD2036,2023-04-14,C0205,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.1,44.99,Central,Credit Card,Completed,2023,4,Apr,Q2
+ORD2037,2023-01-29,C0127,New,P017,Vitamin C Serum,Beauty,2,22.99,0.05,43.68,South,Paypal,Completed,2023,1,Jan,Q1
+ORD2038,2023-12-20,C0021,New,P006,Yoga Mat,Sports,5,29.99,0.05,142.45,North,Paypal,Completed,2023,12,Dec,Q4
+ORD2039,2023-09-25,C0117,Returning,P007,Running Shoes,Sports,2,74.99,0.2,119.98,East,Credit Card,Completed,2023,9,Sep,Q3
+ORD2040,2023-04-11,C0043,New,P015,Scented Candle Pack,Home & Kitchen,4,24.99,0.0,99.96,East,Gift Card,Completed,2023,4,Apr,Q2
+ORD2041,2023-11-22,C0001,New,P015,Scented Candle Pack,Home & Kitchen,3,24.99,0.15,63.72,Central,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2042,2023-09-21,C0154,Returning,P021,Python Programming Book,Books,3,29.99,0.0,89.97,West,Credit Card,Completed,2023,9,Sep,Q3
+ORD2043,2023-04-04,C0458,Vip,P011,Coffee Maker,Home & Kitchen,5,59.99,0.2,239.96,East,Credit Card,Completed,2023,4,Apr,Q2
+ORD2044,2023-08-15,C0276,New,P022,Fiction Novel - Bestseller,Books,2,14.99,0.0,29.98,Central,Debit Card,Completed,2023,8,Aug,Q3
+ORD2045,2023-08-30,C0475,New,P010,Protein Powder 2lb,Sports,5,39.99,0.0,199.95,West,Paypal,Completed,2023,8,Aug,Q3
+ORD2046,2023-03-22,C0243,Returning,P017,Vitamin C Serum,Beauty,5,22.99,0.15,97.71,West,Debit Card,Completed,2023,3,Mar,Q1
+ORD2047,2023-07-09,C0373,New,P011,Coffee Maker,Home & Kitchen,3,59.99,0.1,161.97,West,Credit Card,Completed,2023,7,Jul,Q3
+ORD2048,2023-07-26,C0182,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.2,87.98,South,Debit Card,Completed,2023,7,Jul,Q3
+ORD2049,2023-01-13,C0167,New,P013,Non-stick Pan Set,Home & Kitchen,5,44.99,0.0,224.95,East,Credit Card,Completed,2023,1,Jan,Q1
+ORD2050,2023-02-08,C0371,New,P011,Coffee Maker,Home & Kitchen,4,59.99,0.2,191.97,West,Bank Transfer,Returned,2023,2,Feb,Q1
+ORD2051,2023-05-08,C0301,New,P020,Sunscreen SPF50,Beauty,4,14.99,0.0,59.96,East,Bank Transfer,Completed,2023,5,May,Q2
+ORD2052,2023-05-26,C0451,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.1,107.99,South,Gift Card,Returned,2023,5,May,Q2
+ORD2053,2023-06-03,C0046,New,P018,Electric Toothbrush,Beauty,4,39.99,0.0,159.96,Central,Gift Card,Completed,2023,6,Jun,Q2
+ORD2054,2023-12-25,C0491,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.2,143.98,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2055,2023-07-05,C0498,Vip,P022,Fiction Novel - Bestseller,Books,3,14.99,0.05,42.72,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2056,2023-09-20,C0224,New,P019,Hair Dryer,Beauty,1,49.99,0.1,44.99,North,Credit Card,Completed,2023,9,Sep,Q3
+ORD2057,2023-10-17,C0400,Vip,P018,Electric Toothbrush,Beauty,1,39.99,0.0,39.99,West,Gift Card,Completed,2023,10,Oct,Q4
+ORD2058,2023-08-27,C0078,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,West,Credit Card,Completed,2023,8,Aug,Q3
+ORD2059,2023-07-25,C0320,Vip,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,South,Gift Card,Completed,2023,7,Jul,Q3
+ORD2060,2023-12-12,C0235,Vip,P018,Electric Toothbrush,Beauty,2,39.99,0.1,71.98,South,Paypal,Completed,2023,12,Dec,Q4
+ORD2061,2023-04-16,C0014,Vip,P004,Laptop Stand,Electronics,5,34.99,0.0,174.95,East,Debit Card,Completed,2023,4,Apr,Q2
+ORD2062,2023-04-14,C0139,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.0,109.98,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD2063,2023-07-12,C0438,Returning,P024,Desk Organizer,Office,2,19.99,0.15,33.98,West,Gift Card,Completed,2023,7,Jul,Q3
+ORD2064,2023-03-05,C0260,New,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,Central,Debit Card,Completed,2023,3,Mar,Q1
+ORD2065,2023-06-12,C0047,Returning,P007,Running Shoes,Sports,5,74.99,0.1,337.45,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD2066,2023-02-21,C0429,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.15,33.99,North,Bank Transfer,Returned,2023,2,Feb,Q1
+ORD2067,2023-08-30,C0374,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,South,Gift Card,Completed,2023,8,Aug,Q3
+ORD2068,2023-03-21,C0391,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,East,Debit Card,Completed,2023,3,Mar,Q1
+ORD2069,2023-11-13,C0215,New,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,South,Debit Card,Returned,2023,11,Nov,Q4
+ORD2070,2023-06-06,C0466,Returning,P012,Air Fryer,Home & Kitchen,3,89.99,0.1,242.97,West,Credit Card,Completed,2023,6,Jun,Q2
+ORD2071,2023-11-03,C0081,New,P006,Yoga Mat,Sports,1,29.99,0.0,29.99,North,Credit Card,Completed,2023,11,Nov,Q4
+ORD2072,2023-09-01,C0439,New,P014,Knife Set,Home & Kitchen,5,54.99,0.2,219.96,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD2073,2023-05-12,C0277,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,South,Paypal,Completed,2023,5,May,Q2
+ORD2074,2023-04-23,C0116,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.0,119.99,South,Paypal,Completed,2023,4,Apr,Q2
+ORD2075,2023-05-09,C0155,Returning,P022,Fiction Novel - Bestseller,Books,3,14.99,0.2,35.98,East,Paypal,Completed,2023,5,May,Q2
+ORD2076,2023-06-17,C0075,Returning,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,South,Paypal,Completed,2023,6,Jun,Q2
+ORD2077,2023-01-08,C0428,Returning,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,East,Paypal,Completed,2023,1,Jan,Q1
+ORD2078,2023-11-18,C0208,Returning,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,East,Gift Card,Completed,2023,11,Nov,Q4
+ORD2079,2023-06-22,C0131,New,P006,Yoga Mat,Sports,3,29.99,0.2,71.98,East,Gift Card,Completed,2023,6,Jun,Q2
+ORD2080,2023-05-15,C0219,Returning,P012,Air Fryer,Home & Kitchen,1,89.99,0.0,89.99,North,Gift Card,Completed,2023,5,May,Q2
+ORD2081,2023-12-31,C0158,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.15,305.97,Central,Paypal,Completed,2023,12,Dec,Q4
+ORD2082,2023-09-19,C0114,Returning,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,South,Gift Card,Completed,2023,9,Sep,Q3
+ORD2083,2023-09-29,C0186,New,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,South,Credit Card,Completed,2023,9,Sep,Q3
+ORD2084,2023-12-15,C0440,New,P021,Python Programming Book,Books,5,29.99,0.0,149.95,Central,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2085,2023-04-14,C0152,Vip,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.15,152.97,East,Credit Card,Completed,2023,4,Apr,Q2
+ORD2086,2023-02-08,C0343,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.0,119.97,North,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD2087,2023-03-13,C0392,Vip,P006,Yoga Mat,Sports,2,29.99,0.15,50.98,South,Paypal,Completed,2023,3,Mar,Q1
+ORD2088,2023-06-29,C0072,Returning,P009,Resistance Bands Set,Sports,4,15.99,0.0,63.96,South,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD2089,2023-06-17,C0267,Vip,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,West,Debit Card,Completed,2023,6,Jun,Q2
+ORD2090,2023-11-09,C0451,Returning,P003,USB-C Charging Cable,Electronics,3,9.99,0.05,28.47,East,Credit Card,Returned,2023,11,Nov,Q4
+ORD2091,2023-11-17,C0087,New,P019,Hair Dryer,Beauty,4,49.99,0.05,189.96,Central,Gift Card,Completed,2023,11,Nov,Q4
+ORD2092,2023-07-05,C0254,Returning,P022,Fiction Novel - Bestseller,Books,4,14.99,0.15,50.97,East,Debit Card,Completed,2023,7,Jul,Q3
+ORD2093,2023-11-24,C0342,Returning,P014,Knife Set,Home & Kitchen,3,54.99,0.1,148.47,South,Gift Card,Completed,2023,11,Nov,Q4
+ORD2094,2023-09-11,C0341,New,P014,Knife Set,Home & Kitchen,3,54.99,0.0,164.97,Central,Gift Card,Cancelled,2023,9,Sep,Q3
+ORD2095,2023-07-12,C0196,New,P022,Fiction Novel - Bestseller,Books,1,14.99,0.0,14.99,Central,Credit Card,Completed,2023,7,Jul,Q3
+ORD2096,2023-05-03,C0364,Returning,P022,Fiction Novel - Bestseller,Books,5,14.99,0.15,63.71,West,Bank Transfer,Completed,2023,5,May,Q2
+ORD2097,2023-11-18,C0343,Returning,P014,Knife Set,Home & Kitchen,1,54.99,0.0,54.99,North,Debit Card,Completed,2023,11,Nov,Q4
+ORD2098,2023-05-10,C0177,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.0,44.97,East,Paypal,Completed,2023,5,May,Q2
+ORD2099,2023-04-18,C0332,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.15,101.97,West,Credit Card,Completed,2023,4,Apr,Q2
+ORD2100,2023-06-20,C0379,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.1,71.98,West,Debit Card,Completed,2023,6,Jun,Q2
+ORD2101,2023-11-15,C0388,New,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD2102,2023-06-15,C0298,Vip,P007,Running Shoes,Sports,3,74.99,0.05,213.72,North,Paypal,Completed,2023,6,Jun,Q2
+ORD2103,2023-02-17,C0469,New,P020,Sunscreen SPF50,Beauty,4,14.99,0.05,56.96,South,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD2104,2023-02-12,C0227,New,P008,Water Bottle,Sports,1,19.99,0.0,19.99,West,Paypal,Completed,2023,2,Feb,Q1
+ORD2105,2023-04-21,C0125,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.2,31.99,Central,Paypal,Completed,2023,4,Apr,Q2
+ORD2106,2023-07-31,C0298,Vip,P017,Vitamin C Serum,Beauty,4,22.99,0.15,78.17,East,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2107,2023-07-09,C0164,Returning,P008,Water Bottle,Sports,5,19.99,0.1,89.95,South,Gift Card,Completed,2023,7,Jul,Q3
+ORD2108,2023-10-24,C0363,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.1,82.76,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD2109,2023-04-25,C0429,Returning,P019,Hair Dryer,Beauty,1,49.99,0.2,39.99,South,Credit Card,Completed,2023,4,Apr,Q2
+ORD2110,2023-10-14,C0030,Returning,P021,Python Programming Book,Books,3,29.99,0.2,71.98,North,Debit Card,Completed,2023,10,Oct,Q4
+ORD2111,2023-10-19,C0015,New,P024,Desk Organizer,Office,5,19.99,0.2,79.96,West,Paypal,Completed,2023,10,Oct,Q4
+ORD2112,2023-12-05,C0357,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.1,107.97,West,Paypal,Completed,2023,12,Dec,Q4
+ORD2113,2023-10-28,C0498,Vip,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,North,Gift Card,Completed,2023,10,Oct,Q4
+ORD2114,2023-06-19,C0294,New,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.15,152.97,South,Credit Card,Completed,2023,6,Jun,Q2
+ORD2115,2023-06-09,C0221,Returning,P023,Notebook 3-Pack,Office,3,11.99,0.2,28.78,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD2116,2023-06-23,C0269,Returning,P004,Laptop Stand,Electronics,3,34.99,0.0,104.97,East,Credit Card,Completed,2023,6,Jun,Q2
+ORD2117,2023-03-28,C0007,New,P017,Vitamin C Serum,Beauty,1,22.99,0.1,20.69,Central,Debit Card,Completed,2023,3,Mar,Q1
+ORD2118,2023-09-13,C0500,Returning,P007,Running Shoes,Sports,3,74.99,0.0,224.97,Central,Paypal,Completed,2023,9,Sep,Q3
+ORD2119,2023-04-01,C0016,Returning,P015,Scented Candle Pack,Home & Kitchen,5,24.99,0.0,124.95,North,Debit Card,Returned,2023,4,Apr,Q2
+ORD2120,2023-05-30,C0093,New,P022,Fiction Novel - Bestseller,Books,5,14.99,0.0,74.95,Central,Debit Card,Completed,2023,5,May,Q2
+ORD2121,2023-12-09,C0127,New,P011,Coffee Maker,Home & Kitchen,3,59.99,0.0,179.97,West,Credit Card,Completed,2023,12,Dec,Q4
+ORD2122,2023-07-03,C0416,Returning,P016,Moisturizing Face Cream,Beauty,5,18.99,0.0,94.95,Central,Gift Card,Completed,2023,7,Jul,Q3
+ORD2123,2023-09-25,C0330,Vip,P018,Electric Toothbrush,Beauty,2,39.99,0.05,75.98,West,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD2124,2023-08-11,C0013,Vip,P016,Moisturizing Face Cream,Beauty,4,18.99,0.0,75.96,West,Debit Card,Completed,2023,8,Aug,Q3
+ORD2125,2023-12-17,C0426,New,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,Central,Gift Card,Returned,2023,12,Dec,Q4
+ORD2126,2023-07-17,C0027,Returning,P018,Electric Toothbrush,Beauty,4,39.99,0.0,159.96,South,Credit Card,Completed,2023,7,Jul,Q3
+ORD2127,2023-09-11,C0314,Vip,P021,Python Programming Book,Books,1,29.99,0.0,29.99,East,Credit Card,Completed,2023,9,Sep,Q3
+ORD2128,2023-07-25,C0307,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.05,227.98,East,Paypal,Completed,2023,7,Jul,Q3
+ORD2129,2023-12-01,C0210,New,P009,Resistance Bands Set,Sports,1,15.99,0.15,13.59,South,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2130,2023-11-17,C0357,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,North,Paypal,Completed,2023,11,Nov,Q4
+ORD2131,2023-09-08,C0168,Returning,P018,Electric Toothbrush,Beauty,2,39.99,0.05,75.98,East,Gift Card,Returned,2023,9,Sep,Q3
+ORD2132,2023-05-27,C0134,New,P019,Hair Dryer,Beauty,1,49.99,0.0,49.99,North,Gift Card,Completed,2023,5,May,Q2
+ORD2133,2023-09-12,C0019,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.2,73.57,South,Credit Card,Completed,2023,9,Sep,Q3
+ORD2134,2023-12-22,C0224,New,P008,Water Bottle,Sports,5,19.99,0.1,89.95,North,Gift Card,Completed,2023,12,Dec,Q4
+ORD2135,2023-06-12,C0486,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.1,161.98,West,Paypal,Completed,2023,6,Jun,Q2
+ORD2136,2023-11-26,C0079,Returning,P013,Non-stick Pan Set,Home & Kitchen,3,44.99,0.0,134.97,West,Credit Card,Completed,2023,11,Nov,Q4
+ORD2137,2023-08-14,C0309,Returning,P008,Water Bottle,Sports,5,19.99,0.05,94.95,North,Credit Card,Completed,2023,8,Aug,Q3
+ORD2138,2023-12-17,C0274,Returning,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,North,Paypal,Completed,2023,12,Dec,Q4
+ORD2139,2023-01-04,C0030,Returning,P019,Hair Dryer,Beauty,4,49.99,0.0,199.96,Central,Credit Card,Completed,2023,1,Jan,Q1
+ORD2140,2023-11-27,C0316,Returning,P022,Fiction Novel - Bestseller,Books,4,14.99,0.2,47.97,East,Debit Card,Completed,2023,11,Nov,Q4
+ORD2141,2023-11-22,C0233,Returning,P005,Mechanical Keyboard,Electronics,5,119.99,0.1,539.95,West,Debit Card,Completed,2023,11,Nov,Q4
+ORD2142,2023-03-24,C0222,Vip,P001,Wireless Headphones,Electronics,3,89.99,0.0,269.97,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD2143,2023-06-30,C0216,Returning,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.2,143.97,East,Debit Card,Completed,2023,6,Jun,Q2
+ORD2144,2023-04-16,C0098,New,P023,Notebook 3-Pack,Office,5,11.99,0.0,59.95,East,Bank Transfer,Returned,2023,4,Apr,Q2
+ORD2145,2023-07-29,C0110,Returning,P010,Protein Powder 2lb,Sports,4,39.99,0.0,159.96,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2146,2023-01-27,C0283,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.15,101.98,North,Paypal,Returned,2023,1,Jan,Q1
+ORD2147,2023-07-17,C0140,Returning,P006,Yoga Mat,Sports,5,29.99,0.0,149.95,South,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2148,2023-06-12,C0067,Returning,P024,Desk Organizer,Office,4,19.99,0.1,71.96,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD2149,2023-02-03,C0472,Returning,P001,Wireless Headphones,Electronics,1,89.99,0.1,80.99,South,Paypal,Completed,2023,2,Feb,Q1
+ORD2150,2023-04-20,C0186,New,P003,USB-C Charging Cable,Electronics,5,9.99,0.1,44.96,South,Debit Card,Completed,2023,4,Apr,Q2
+ORD2151,2023-06-05,C0082,New,P018,Electric Toothbrush,Beauty,2,39.99,0.0,79.98,South,Gift Card,Completed,2023,6,Jun,Q2
+ORD2152,2023-10-10,C0144,Returning,P023,Notebook 3-Pack,Office,2,11.99,0.0,23.98,North,Paypal,Completed,2023,10,Oct,Q4
+ORD2153,2023-07-15,C0088,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.1,17.09,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2154,2023-12-10,C0044,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.0,179.97,South,Credit Card,Completed,2023,12,Dec,Q4
+ORD2155,2023-12-09,C0165,New,P021,Python Programming Book,Books,3,29.99,0.0,89.97,Central,Gift Card,Completed,2023,12,Dec,Q4
+ORD2156,2023-04-09,C0463,Returning,P017,Vitamin C Serum,Beauty,1,22.99,0.2,18.39,East,Debit Card,Completed,2023,4,Apr,Q2
+ORD2157,2023-06-22,C0389,Vip,P024,Desk Organizer,Office,4,19.99,0.0,79.96,Central,Credit Card,Completed,2023,6,Jun,Q2
+ORD2158,2023-10-21,C0103,New,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.15,152.97,West,Debit Card,Completed,2023,10,Oct,Q4
+ORD2159,2023-08-06,C0068,Returning,P011,Coffee Maker,Home & Kitchen,3,59.99,0.05,170.97,West,Credit Card,Completed,2023,8,Aug,Q3
+ORD2160,2023-12-08,C0459,Returning,P017,Vitamin C Serum,Beauty,1,22.99,0.0,22.99,North,Paypal,Completed,2023,12,Dec,Q4
+ORD2161,2023-07-11,C0411,Returning,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,East,Gift Card,Completed,2023,7,Jul,Q3
+ORD2162,2023-02-06,C0495,Returning,P021,Python Programming Book,Books,4,29.99,0.1,107.96,South,Paypal,Completed,2023,2,Feb,Q1
+ORD2163,2023-02-11,C0488,Returning,P023,Notebook 3-Pack,Office,1,11.99,0.0,11.99,North,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD2164,2023-06-14,C0244,Returning,P007,Running Shoes,Sports,2,74.99,0.2,119.98,Central,Credit Card,Completed,2023,6,Jun,Q2
+ORD2165,2023-08-15,C0041,Returning,P001,Wireless Headphones,Electronics,2,89.99,0.0,179.98,South,Credit Card,Completed,2023,8,Aug,Q3
+ORD2166,2023-12-26,C0096,Returning,P007,Running Shoes,Sports,3,74.99,0.0,224.97,Central,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2167,2023-09-17,C0219,Returning,P007,Running Shoes,Sports,3,74.99,0.1,202.47,East,Debit Card,Completed,2023,9,Sep,Q3
+ORD2168,2023-03-24,C0253,New,P003,USB-C Charging Cable,Electronics,3,9.99,0.0,29.97,West,Credit Card,Completed,2023,3,Mar,Q1
+ORD2169,2023-12-12,C0395,New,P019,Hair Dryer,Beauty,3,49.99,0.0,149.97,East,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2170,2023-07-09,C0251,New,P025,Webcam 1080p,Electronics,3,69.99,0.0,209.97,West,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2171,2023-08-25,C0238,Returning,P013,Non-stick Pan Set,Home & Kitchen,4,44.99,0.2,143.97,North,Paypal,Completed,2023,8,Aug,Q3
+ORD2172,2023-06-12,C0077,New,P021,Python Programming Book,Books,4,29.99,0.1,107.96,South,Paypal,Completed,2023,6,Jun,Q2
+ORD2173,2023-04-22,C0242,New,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.05,85.48,East,Gift Card,Completed,2023,4,Apr,Q2
+ORD2174,2023-05-23,C0311,New,P016,Moisturizing Face Cream,Beauty,4,18.99,0.15,64.57,North,Debit Card,Completed,2023,5,May,Q2
+ORD2175,2023-02-24,C0362,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.05,227.96,South,Bank Transfer,Completed,2023,2,Feb,Q1
+ORD2176,2023-09-09,C0324,New,P010,Protein Powder 2lb,Sports,2,39.99,0.1,71.98,North,Gift Card,Completed,2023,9,Sep,Q3
+ORD2177,2023-12-19,C0290,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.0,359.96,East,Paypal,Completed,2023,12,Dec,Q4
+ORD2178,2023-10-12,C0358,Returning,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,South,Gift Card,Returned,2023,10,Oct,Q4
+ORD2179,2023-11-09,C0251,New,P008,Water Bottle,Sports,5,19.99,0.2,79.96,West,Paypal,Completed,2023,11,Nov,Q4
+ORD2180,2023-11-16,C0252,Vip,P017,Vitamin C Serum,Beauty,4,22.99,0.05,87.36,East,Paypal,Completed,2023,11,Nov,Q4
+ORD2181,2023-01-31,C0325,Returning,P008,Water Bottle,Sports,1,19.99,0.1,17.99,East,Debit Card,Completed,2023,1,Jan,Q1
+ORD2182,2023-11-06,C0422,Vip,P007,Running Shoes,Sports,2,74.99,0.0,149.98,Central,Gift Card,Completed,2023,11,Nov,Q4
+ORD2183,2023-05-25,C0217,New,P013,Non-stick Pan Set,Home & Kitchen,1,44.99,0.05,42.74,West,Credit Card,Completed,2023,5,May,Q2
+ORD2184,2023-07-08,C0229,New,P005,Mechanical Keyboard,Electronics,4,119.99,0.0,479.96,East,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2185,2023-05-22,C0233,Returning,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,North,Debit Card,Completed,2023,5,May,Q2
+ORD2186,2023-10-10,C0162,New,P005,Mechanical Keyboard,Electronics,4,119.99,0.0,479.96,East,Gift Card,Completed,2023,10,Oct,Q4
+ORD2187,2023-06-15,C0021,New,P019,Hair Dryer,Beauty,5,49.99,0.0,249.95,North,Paypal,Completed,2023,6,Jun,Q2
+ORD2188,2023-03-19,C0482,Returning,P006,Yoga Mat,Sports,2,29.99,0.0,59.98,West,Debit Card,Completed,2023,3,Mar,Q1
+ORD2189,2023-10-07,C0329,New,P014,Knife Set,Home & Kitchen,4,54.99,0.0,219.96,South,Credit Card,Completed,2023,10,Oct,Q4
+ORD2190,2023-05-14,C0331,New,P002,Bluetooth Speaker,Electronics,5,49.99,0.0,249.95,North,Credit Card,Completed,2023,5,May,Q2
+ORD2191,2023-03-12,C0199,Returning,P011,Coffee Maker,Home & Kitchen,4,59.99,0.0,239.96,West,Gift Card,Completed,2023,3,Mar,Q1
+ORD2192,2023-02-04,C0019,Returning,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,Central,Debit Card,Completed,2023,2,Feb,Q1
+ORD2193,2023-03-26,C0275,Returning,P005,Mechanical Keyboard,Electronics,1,119.99,0.05,113.99,South,Gift Card,Completed,2023,3,Mar,Q1
+ORD2194,2023-05-12,C0460,Vip,P011,Coffee Maker,Home & Kitchen,3,59.99,0.15,152.97,Central,Gift Card,Completed,2023,5,May,Q2
+ORD2195,2023-07-27,C0022,Vip,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD2196,2023-12-20,C0419,Vip,P019,Hair Dryer,Beauty,3,49.99,0.1,134.97,East,Paypal,Completed,2023,12,Dec,Q4
+ORD2197,2023-09-19,C0111,Vip,P001,Wireless Headphones,Electronics,2,89.99,0.1,161.98,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD2198,2023-07-20,C0472,Returning,P006,Yoga Mat,Sports,4,29.99,0.2,95.97,South,Credit Card,Completed,2023,7,Jul,Q3
+ORD2199,2023-11-12,C0437,Vip,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2200,2023-03-23,C0111,Vip,P012,Air Fryer,Home & Kitchen,2,89.99,0.15,152.98,North,Debit Card,Completed,2023,3,Mar,Q1
+ORD2201,2023-06-04,C0477,Returning,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.0,49.98,North,Bank Transfer,Completed,2023,6,Jun,Q2
+ORD2202,2023-03-31,C0372,New,P003,USB-C Charging Cable,Electronics,2,9.99,0.2,15.98,East,Credit Card,Completed,2023,3,Mar,Q1
+ORD2203,2023-12-26,C0375,Returning,P003,USB-C Charging Cable,Electronics,2,9.99,0.0,19.98,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2204,2023-08-27,C0296,Returning,P001,Wireless Headphones,Electronics,1,89.99,0.0,89.99,West,Paypal,Returned,2023,8,Aug,Q3
+ORD2205,2023-05-17,C0494,New,P009,Resistance Bands Set,Sports,2,15.99,0.0,31.98,North,Gift Card,Completed,2023,5,May,Q2
+ORD2206,2023-08-11,C0251,New,P023,Notebook 3-Pack,Office,2,11.99,0.0,23.98,West,Gift Card,Completed,2023,8,Aug,Q3
+ORD2207,2023-03-25,C0372,New,P012,Air Fryer,Home & Kitchen,5,89.99,0.0,449.95,Central,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD2208,2023-07-10,C0393,Vip,P012,Air Fryer,Home & Kitchen,3,89.99,0.0,269.97,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2209,2023-03-12,C0331,New,P012,Air Fryer,Home & Kitchen,4,89.99,0.2,287.97,North,Debit Card,Completed,2023,3,Mar,Q1
+ORD2210,2023-11-17,C0277,New,P011,Coffee Maker,Home & Kitchen,2,59.99,0.0,119.98,West,Credit Card,Returned,2023,11,Nov,Q4
+ORD2211,2023-09-14,C0054,New,P017,Vitamin C Serum,Beauty,5,22.99,0.0,114.95,South,Debit Card,Completed,2023,9,Sep,Q3
+ORD2212,2023-09-08,C0429,Returning,P024,Desk Organizer,Office,3,19.99,0.15,50.97,East,Bank Transfer,Completed,2023,9,Sep,Q3
+ORD2213,2023-12-19,C0116,Returning,P004,Laptop Stand,Electronics,4,34.99,0.0,139.96,North,Gift Card,Completed,2023,12,Dec,Q4
+ORD2214,2023-06-06,C0156,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.0,89.98,East,Credit Card,Returned,2023,6,Jun,Q2
+ORD2215,2023-04-17,C0349,New,P025,Webcam 1080p,Electronics,1,69.99,0.0,69.99,East,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD2216,2023-06-03,C0107,Returning,P012,Air Fryer,Home & Kitchen,3,89.99,0.15,229.47,Central,Credit Card,Completed,2023,6,Jun,Q2
+ORD2217,2023-12-14,C0256,New,P002,Bluetooth Speaker,Electronics,3,49.99,0.1,134.97,West,Gift Card,Completed,2023,12,Dec,Q4
+ORD2218,2023-02-20,C0318,New,P019,Hair Dryer,Beauty,3,49.99,0.2,119.98,North,Bank Transfer,Cancelled,2023,2,Feb,Q1
+ORD2219,2023-05-10,C0126,Returning,P003,USB-C Charging Cable,Electronics,1,9.99,0.2,7.99,West,Credit Card,Completed,2023,5,May,Q2
+ORD2220,2023-06-15,C0361,Vip,P025,Webcam 1080p,Electronics,4,69.99,0.0,279.96,Central,Credit Card,Completed,2023,6,Jun,Q2
+ORD2221,2023-09-17,C0093,New,P017,Vitamin C Serum,Beauty,4,22.99,0.05,87.36,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD2222,2023-10-27,C0252,Vip,P017,Vitamin C Serum,Beauty,2,22.99,0.2,36.78,East,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD2223,2023-02-09,C0128,New,P016,Moisturizing Face Cream,Beauty,1,18.99,0.15,16.14,West,Credit Card,Completed,2023,2,Feb,Q1
+ORD2224,2023-06-04,C0444,Vip,P011,Coffee Maker,Home & Kitchen,5,59.99,0.2,239.96,North,Credit Card,Completed,2023,6,Jun,Q2
+ORD2225,2023-03-26,C0485,New,P024,Desk Organizer,Office,5,19.99,0.0,99.95,North,Gift Card,Completed,2023,3,Mar,Q1
+ORD2226,2023-12-22,C0055,Returning,P018,Electric Toothbrush,Beauty,4,39.99,0.2,127.97,North,Credit Card,Completed,2023,12,Dec,Q4
+ORD2227,2023-02-14,C0184,New,P022,Fiction Novel - Bestseller,Books,4,14.99,0.15,50.97,South,Credit Card,Completed,2023,2,Feb,Q1
+ORD2228,2023-01-13,C0096,Returning,P019,Hair Dryer,Beauty,2,49.99,0.2,79.98,West,Credit Card,Completed,2023,1,Jan,Q1
+ORD2229,2023-12-03,C0060,New,P014,Knife Set,Home & Kitchen,5,54.99,0.0,274.95,West,Credit Card,Completed,2023,12,Dec,Q4
+ORD2230,2023-07-10,C0058,Vip,P001,Wireless Headphones,Electronics,5,89.99,0.05,427.45,South,Debit Card,Completed,2023,7,Jul,Q3
+ORD2231,2023-04-20,C0245,Returning,P016,Moisturizing Face Cream,Beauty,4,18.99,0.0,75.96,Central,Credit Card,Completed,2023,4,Apr,Q2
+ORD2232,2023-09-19,C0035,Returning,P025,Webcam 1080p,Electronics,4,69.99,0.0,279.96,East,Paypal,Completed,2023,9,Sep,Q3
+ORD2233,2023-05-15,C0222,Vip,P025,Webcam 1080p,Electronics,1,69.99,0.1,62.99,East,Bank Transfer,Completed,2023,5,May,Q2
+ORD2234,2023-03-07,C0456,Returning,P017,Vitamin C Serum,Beauty,4,22.99,0.0,91.96,North,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD2235,2023-11-04,C0288,New,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,East,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2236,2023-11-29,C0156,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.1,269.95,West,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2237,2023-12-19,C0473,New,P018,Electric Toothbrush,Beauty,5,39.99,0.0,199.95,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD2238,2023-09-22,C0129,New,P003,USB-C Charging Cable,Electronics,3,9.99,0.05,28.47,East,Paypal,Completed,2023,9,Sep,Q3
+ORD2239,2023-10-17,C0099,Returning,P010,Protein Powder 2lb,Sports,3,39.99,0.15,101.97,South,Gift Card,Completed,2023,10,Oct,Q4
+ORD2240,2023-12-19,C0352,New,P022,Fiction Novel - Bestseller,Books,3,14.99,0.1,40.47,North,Debit Card,Completed,2023,12,Dec,Q4
+ORD2241,2023-11-23,C0405,New,P020,Sunscreen SPF50,Beauty,3,14.99,0.0,44.97,West,Bank Transfer,Completed,2023,11,Nov,Q4
+ORD2242,2023-08-24,C0131,New,P005,Mechanical Keyboard,Electronics,5,119.99,0.0,599.95,West,Credit Card,Completed,2023,8,Aug,Q3
+ORD2243,2023-02-04,C0476,Returning,P009,Resistance Bands Set,Sports,4,15.99,0.2,51.17,Central,Gift Card,Returned,2023,2,Feb,Q1
+ORD2244,2023-08-04,C0219,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,South,Credit Card,Completed,2023,8,Aug,Q3
+ORD2245,2023-01-28,C0143,Vip,P003,USB-C Charging Cable,Electronics,1,9.99,0.05,9.49,West,Paypal,Completed,2023,1,Jan,Q1
+ORD2246,2023-10-18,C0173,Returning,P004,Laptop Stand,Electronics,5,34.99,0.05,166.2,Central,Gift Card,Completed,2023,10,Oct,Q4
+ORD2247,2023-03-19,C0163,Returning,P019,Hair Dryer,Beauty,2,49.99,0.0,99.98,Central,Credit Card,Completed,2023,3,Mar,Q1
+ORD2248,2023-03-24,C0315,Returning,P024,Desk Organizer,Office,3,19.99,0.2,47.98,South,Bank Transfer,Completed,2023,3,Mar,Q1
+ORD2249,2023-11-09,C0470,Returning,P006,Yoga Mat,Sports,2,29.99,0.05,56.98,Central,Gift Card,Completed,2023,11,Nov,Q4
+ORD2250,2023-07-17,C0052,Returning,P008,Water Bottle,Sports,1,19.99,0.15,16.99,West,Gift Card,Completed,2023,7,Jul,Q3
+ORD2251,2023-07-14,C0140,Returning,P025,Webcam 1080p,Electronics,2,69.99,0.2,111.98,North,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2252,2023-09-17,C0311,New,P015,Scented Candle Pack,Home & Kitchen,2,24.99,0.1,44.98,West,Paypal,Completed,2023,9,Sep,Q3
+ORD2253,2023-07-26,C0181,New,P011,Coffee Maker,Home & Kitchen,4,59.99,0.05,227.96,Central,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2254,2023-10-16,C0034,New,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,West,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD2255,2023-02-15,C0118,Vip,P012,Air Fryer,Home & Kitchen,3,89.99,0.1,242.97,South,Gift Card,Completed,2023,2,Feb,Q1
+ORD2256,2023-11-27,C0415,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,North,Paypal,Cancelled,2023,11,Nov,Q4
+ORD2257,2023-10-11,C0269,Returning,P003,USB-C Charging Cable,Electronics,3,9.99,0.2,23.98,South,Paypal,Completed,2023,10,Oct,Q4
+ORD2258,2023-07-29,C0035,Returning,P017,Vitamin C Serum,Beauty,2,22.99,0.0,45.98,South,Debit Card,Completed,2023,7,Jul,Q3
+ORD2259,2023-10-08,C0459,Returning,P014,Knife Set,Home & Kitchen,2,54.99,0.0,109.98,North,Credit Card,Completed,2023,10,Oct,Q4
+ORD2260,2023-02-21,C0274,Returning,P006,Yoga Mat,Sports,1,29.99,0.2,23.99,Central,Paypal,Completed,2023,2,Feb,Q1
+ORD2261,2023-05-20,C0257,New,P001,Wireless Headphones,Electronics,5,89.99,0.0,449.95,South,Paypal,Completed,2023,5,May,Q2
+ORD2262,2023-11-08,C0401,New,P019,Hair Dryer,Beauty,3,49.99,0.2,119.98,South,Paypal,Completed,2023,11,Nov,Q4
+ORD2263,2023-11-24,C0035,Returning,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,West,Gift Card,Completed,2023,11,Nov,Q4
+ORD2264,2023-09-26,C0483,New,P021,Python Programming Book,Books,5,29.99,0.1,134.95,West,Debit Card,Completed,2023,9,Sep,Q3
+ORD2265,2023-03-27,C0065,Returning,P016,Moisturizing Face Cream,Beauty,1,18.99,0.0,18.99,North,Gift Card,Completed,2023,3,Mar,Q1
+ORD2266,2023-07-31,C0192,Returning,P010,Protein Powder 2lb,Sports,1,39.99,0.1,35.99,South,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2267,2023-06-04,C0009,New,P005,Mechanical Keyboard,Electronics,2,119.99,0.2,191.98,East,Paypal,Completed,2023,6,Jun,Q2
+ORD2268,2023-08-26,C0126,Returning,P002,Bluetooth Speaker,Electronics,2,49.99,0.0,99.98,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD2269,2023-10-10,C0035,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.1,51.27,North,Paypal,Completed,2023,10,Oct,Q4
+ORD2270,2023-12-31,C0013,Vip,P002,Bluetooth Speaker,Electronics,5,49.99,0.0,249.95,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD2271,2023-08-24,C0146,Vip,P011,Coffee Maker,Home & Kitchen,3,59.99,0.0,179.97,West,Bank Transfer,Completed,2023,8,Aug,Q3
+ORD2272,2023-09-21,C0281,Returning,P025,Webcam 1080p,Electronics,5,69.99,0.0,349.95,East,Bank Transfer,Cancelled,2023,9,Sep,Q3
+ORD2273,2023-11-22,C0391,Returning,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,North,Debit Card,Completed,2023,11,Nov,Q4
+ORD2274,2023-04-10,C0214,Vip,P007,Running Shoes,Sports,2,74.99,0.15,127.48,North,Credit Card,Completed,2023,4,Apr,Q2
+ORD2275,2023-02-03,C0474,Returning,P006,Yoga Mat,Sports,4,29.99,0.0,119.96,Central,Debit Card,Completed,2023,2,Feb,Q1
+ORD2276,2023-05-13,C0456,Returning,P018,Electric Toothbrush,Beauty,3,39.99,0.1,107.97,Central,Gift Card,Completed,2023,5,May,Q2
+ORD2277,2023-12-16,C0399,Returning,P020,Sunscreen SPF50,Beauty,2,14.99,0.0,29.98,Central,Debit Card,Completed,2023,12,Dec,Q4
+ORD2278,2023-07-27,C0154,Returning,P019,Hair Dryer,Beauty,3,49.99,0.0,149.97,South,Paypal,Completed,2023,7,Jul,Q3
+ORD2279,2023-09-16,C0205,Returning,P024,Desk Organizer,Office,4,19.99,0.1,71.96,North,Debit Card,Completed,2023,9,Sep,Q3
+ORD2280,2023-01-30,C0079,Returning,P014,Knife Set,Home & Kitchen,4,54.99,0.2,175.97,East,Paypal,Cancelled,2023,1,Jan,Q1
+ORD2281,2023-07-22,C0221,Returning,P013,Non-stick Pan Set,Home & Kitchen,2,44.99,0.05,85.48,Central,Debit Card,Completed,2023,7,Jul,Q3
+ORD2282,2023-10-31,C0052,Returning,P003,USB-C Charging Cable,Electronics,1,9.99,0.0,9.99,West,Credit Card,Completed,2023,10,Oct,Q4
+ORD2283,2023-12-24,C0002,Vip,P002,Bluetooth Speaker,Electronics,4,49.99,0.0,199.96,East,Gift Card,Completed,2023,12,Dec,Q4
+ORD2284,2023-02-14,C0170,New,P010,Protein Powder 2lb,Sports,1,39.99,0.0,39.99,North,Paypal,Cancelled,2023,2,Feb,Q1
+ORD2285,2023-09-09,C0150,New,P019,Hair Dryer,Beauty,5,49.99,0.0,249.95,Central,Debit Card,Completed,2023,9,Sep,Q3
+ORD2286,2023-12-25,C0311,New,P016,Moisturizing Face Cream,Beauty,2,18.99,0.05,36.08,West,Bank Transfer,Completed,2023,12,Dec,Q4
+ORD2287,2023-06-06,C0418,New,P023,Notebook 3-Pack,Office,4,11.99,0.15,40.77,East,Debit Card,Completed,2023,6,Jun,Q2
+ORD2288,2023-04-18,C0361,Vip,P005,Mechanical Keyboard,Electronics,2,119.99,0.0,239.98,North,Bank Transfer,Completed,2023,4,Apr,Q2
+ORD2289,2023-03-06,C0145,Returning,P003,USB-C Charging Cable,Electronics,3,9.99,0.1,26.97,North,Gift Card,Completed,2023,3,Mar,Q1
+ORD2290,2023-10-28,C0108,Returning,P023,Notebook 3-Pack,Office,4,11.99,0.0,47.96,North,Credit Card,Completed,2023,10,Oct,Q4
+ORD2291,2023-05-10,C0238,Returning,P016,Moisturizing Face Cream,Beauty,4,18.99,0.1,68.36,West,Debit Card,Completed,2023,5,May,Q2
+ORD2292,2023-04-05,C0489,New,P006,Yoga Mat,Sports,3,29.99,0.15,76.47,North,Paypal,Completed,2023,4,Apr,Q2
+ORD2293,2023-05-03,C0491,Returning,P016,Moisturizing Face Cream,Beauty,3,18.99,0.0,56.97,East,Debit Card,Completed,2023,5,May,Q2
+ORD2294,2023-11-11,C0054,New,P001,Wireless Headphones,Electronics,4,89.99,0.0,359.96,Central,Debit Card,Completed,2023,11,Nov,Q4
+ORD2295,2023-09-29,C0303,New,P017,Vitamin C Serum,Beauty,5,22.99,0.0,114.95,West,Gift Card,Completed,2023,9,Sep,Q3
+ORD2296,2023-10-08,C0234,New,P025,Webcam 1080p,Electronics,1,69.99,0.05,66.49,North,Bank Transfer,Completed,2023,10,Oct,Q4
+ORD2297,2023-11-08,C0428,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,North,Paypal,Completed,2023,11,Nov,Q4
+ORD2298,2023-12-09,C0203,Returning,P009,Resistance Bands Set,Sports,3,15.99,0.0,47.97,West,Paypal,Completed,2023,12,Dec,Q4
+ORD2299,2023-07-23,C0491,Returning,P002,Bluetooth Speaker,Electronics,1,49.99,0.05,47.49,North,Gift Card,Completed,2023,7,Jul,Q3
+ORD2300,2023-11-24,C0308,Vip,P025,Webcam 1080p,Electronics,1,69.99,0.2,55.99,East,Credit Card,Cancelled,2023,11,Nov,Q4
+ORD2301,2023-07-19,C0091,Returning,P011,Coffee Maker,Home & Kitchen,5,59.99,0.0,299.95,South,Bank Transfer,Completed,2023,7,Jul,Q3
+ORD2302,2023-01-11,C0375,Returning,P024,Desk Organizer,Office,3,19.99,0.0,59.97,West,Paypal,Completed,2023,1,Jan,Q1
+ORD2303,2023-03-25,C0478,Returning,P025,Webcam 1080p,Electronics,3,69.99,0.05,199.47,North,Paypal,Cancelled,2023,3,Mar,Q1
